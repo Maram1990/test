@@ -1,0 +1,1856 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مصدر الرخام والأحجار | جدة — رخام · سيراميك · ترجيت · مغاسل</title>
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="مصدر الرخام والأحجار — جدة. أجود أنواع الرخام الطبيعي، السيراميك، الترجيت، المغاسل المخصصة والأحجار. طريق المدينة · مركز مدينة البناء. ضمان 10 سنوات · تركيب مجاني.">
+<meta name="keywords" content="رخام جدة, مغاسل رخام, سيراميك, ترجيت, حجر طبيعي, رخام كالاكاتا, رخام إيطالي, مصدر الرخام, جدة طريق المدينة">
+<meta name="author" content="مصدر الرخام والأحجار">
+<meta name="robots" content="index, follow">
+<!-- Open Graph -->
+<meta property="og:title" content="مصدر الرخام والأحجار | جدة">
+<meta property="og:description" content="أجود الرخام والأحجار الطبيعية في جدة. مغاسل مخصصة، سيراميك، ترجيت. ضمان 10 سنوات.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<!-- Preconnect & Font Preload -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Almarai:wght@300;400;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F5F0E8;--cream2:#EDE7D9;--stone:#C4B49A;--stone-dark:#9A8470;
+  --dark:#1C1814;--dark2:#2D2620;--text:#3D3530;--text-light:#7A6E66;
+  --gold:#C9A96E;--gold2:#D4AF37;--white:#FEFCF8;--black:#111010;
+  --border:rgba(180,160,130,0.25);--green:#2ecc71;--blue:#3498db;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Almarai',sans-serif;font-weight:400;background:var(--white);color:var(--text);overflow-x:hidden}
+p,li,span,div{font-weight:400}
+button,a,label,.strip-val,.cat-tag,.subtext,.hero-desc,.prod-origin,.prod-cat,
+.ft-links a,.nav-center a,.result-lbl,.cfi-text p,.wf p,.ps p,.tc-text,
+.qp-desc,.ci-val,.feat-text,.ft-brand p{font-weight:500}
+
+/* ─── HERO SLIDER ─── */
+.hero-slider{position:absolute;inset:0;z-index:0}
+.hslide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.5s ease}
+.hslide.active{opacity:1}
+.hslide::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,.30)}
+.hslider-dots{position:absolute;bottom:7rem;left:50%;transform:translateX(-50%);display:flex;gap:.6rem;z-index:5}
+.hdot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.4);cursor:pointer;transition:all .3s;border:none}
+.hdot.active{background:var(--gold);width:24px;border-radius:4px}
+.harrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:var(--white);width:46px;height:46px;font-size:1.6rem;cursor:pointer;transition:all .3s;backdrop-filter:blur(6px);line-height:1}
+.harrow:hover{background:var(--gold);border-color:var(--gold)}
+.harrow-r{right:2rem}
+.harrow-l{left:2rem}
+
+/* ─── GALLERY UPGRADES ─── */
+.gal-filter-row{display:flex;gap:.5rem;flex-wrap:wrap;align-self:flex-end}
+.gpill{padding:.38rem 1.2rem;border:1px solid var(--border);background:transparent;font-family:'Almarai',sans-serif;font-size:.75rem;color:var(--text-light);cursor:pointer;transition:all .3s}
+.gpill:hover,.gpill.active{border-color:var(--gold);background:var(--gold);color:var(--white)}
+.gal-badge{position:absolute;top:12px;right:12px;background:var(--gold);color:var(--dark);font-size:.6rem;letter-spacing:1.5px;padding:.22rem .65rem;z-index:3;opacity:0;transition:opacity .3s}
+.gal-item:hover .gal-badge{opacity:1}
+.gal-details-btn{display:inline-flex;align-items:center;gap:.4rem;color:var(--gold);font-size:.72rem;letter-spacing:1px;margin-top:.6rem;cursor:pointer;transition:all .3s;border-bottom:1px solid transparent}
+.gal-details-btn:hover{border-bottom-color:var(--gold)}
+.gal-item{transition:all .4s}
+.gal-item.hidden{display:none}
+
+/* ─── PROJECT MODAL ─── */
+.proj-modal-veil{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:9100;opacity:0;pointer-events:none;transition:opacity .4s;backdrop-filter:blur(6px)}
+.proj-modal-veil.open{opacity:1;pointer-events:all}
+.proj-modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-40%);z-index:9200;width:min(900px,92vw);max-height:88vh;background:var(--white);overflow-y:auto;opacity:0;pointer-events:none;transition:all .5s cubic-bezier(.25,.46,.45,.94)}
+.proj-modal.open{opacity:1;pointer-events:all;transform:translate(-50%,-50%)}
+.proj-close{position:absolute;top:1.2rem;left:1.2rem;background:var(--dark);border:none;color:var(--white);width:36px;height:36px;cursor:pointer;font-size:1rem;z-index:3;transition:background .3s}
+.proj-close:hover{background:var(--gold)}
+.proj-modal-inner{display:grid;grid-template-columns:1fr 1fr}
+.proj-img-side{height:100%;min-height:420px;position:relative;overflow:hidden}
+.proj-img-side img{width:100%;height:100%;object-fit:cover}
+.proj-img-thumbs{display:flex;gap:6px;padding:.8rem;position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(0,0,0,.8),transparent)}
+.proj-thumb{width:52px;height:40px;object-fit:cover;cursor:pointer;border:2px solid transparent;transition:border-color .3s;flex-shrink:0}
+.proj-thumb.active{border-color:var(--gold)}
+.proj-info-side{padding:2.5rem 2rem;overflow-y:auto}
+.proj-cat-badge{display:inline-block;background:rgba(184,150,62,.12);color:var(--gold);border:1px solid rgba(184,150,62,.3);font-size:.65rem;letter-spacing:2px;padding:.25rem .8rem;margin-bottom:1rem}
+.proj-title{font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--dark);line-height:1.2;margin-bottom:.5rem}
+.proj-location{font-size:.78rem;color:var(--text-light);margin-bottom:1.5rem;display:flex;align-items:center;gap:.4rem}
+.proj-specs{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:1.5rem}
+.proj-spec{padding:.7rem 1rem;background:var(--cream);border:1px solid var(--border)}
+.proj-spec-lbl{font-size:.6rem;letter-spacing:2px;color:var(--text-light);margin-bottom:.2rem}
+.proj-spec-val{font-size:.85rem;color:var(--dark);font-weight:700}
+.proj-desc{font-size:.85rem;color:var(--text-light);line-height:1.9;margin-bottom:2rem}
+.proj-cta-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.proj-cta-row .btn-gold{padding:.75rem 1.5rem;font-size:.82rem}
+.proj-cta-row .nav-btn-ghost{padding:.75rem 1.5rem;font-size:.82rem;border-color:var(--border);color:var(--text-light)}
+
+/* ─── PRODUCT DETAIL MODAL ─── */
+.prod-modal-veil{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:9100;opacity:0;pointer-events:none;transition:opacity .4s;backdrop-filter:blur(5px)}
+.prod-modal-veil.open{opacity:1;pointer-events:all}
+.prod-modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-40%);z-index:9200;width:min(860px,94vw);max-height:90vh;background:var(--white);overflow-y:auto;opacity:0;pointer-events:none;transition:all .5s cubic-bezier(.25,.46,.45,.94)}
+.prod-modal.open{opacity:1;pointer-events:all;transform:translate(-50%,-50%)}
+.pm-close{position:absolute;top:1rem;left:1rem;background:var(--dark);border:none;color:var(--white);width:34px;height:34px;cursor:pointer;font-size:.9rem;z-index:3;transition:background .3s}
+.pm-close:hover{background:var(--gold)}
+.pm-inner{display:grid;grid-template-columns:1fr 1fr}
+.pm-img{position:relative;min-height:400px;overflow:hidden}
+.pm-img-bg{width:100%;height:100%;min-height:400px;transition:transform .6s}
+.pm-img:hover .pm-img-bg{transform:scale(1.04)}
+.pm-zoom-hint{position:absolute;bottom:1rem;right:1rem;background:rgba(0,0,0,.5);color:var(--white);font-size:.65rem;padding:.3rem .7rem;letter-spacing:1px}
+.pm-info{padding:2.5rem 2rem;overflow-y:auto;max-height:90vh}
+.pm-cat{font-size:.65rem;letter-spacing:3px;color:var(--gold);margin-bottom:.5rem}
+.pm-name{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--dark);line-height:1.15;margin-bottom:.5rem}
+.pm-origin{font-size:.78rem;color:var(--text-light);margin-bottom:1.2rem}
+.pm-price-row{display:flex;align-items:baseline;gap:.5rem;margin-bottom:1.5rem;padding:.8rem;background:rgba(184,150,62,.06);border:1px solid rgba(184,150,62,.15)}
+.pm-price{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--gold);font-weight:700}
+.pm-price-unit{font-size:.78rem;color:var(--text-light)}
+.pm-specs-grid{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-bottom:1.5rem}
+.pm-spec{padding:.65rem .9rem;background:var(--cream);border:1px solid var(--border)}
+.pm-spec-lbl{font-size:.58rem;letter-spacing:2px;color:var(--text-light);margin-bottom:.2rem}
+.pm-spec-val{font-size:.82rem;color:var(--dark);font-weight:700}
+.pm-desc{font-size:.82rem;color:var(--text-light);line-height:1.9;margin-bottom:1.5rem}
+.pm-uses{margin-bottom:1.5rem}
+.pm-uses-title{font-size:.68rem;letter-spacing:2px;color:var(--text-light);margin-bottom:.6rem}
+.pm-use-tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.pm-use-tag{padding:.3rem .8rem;background:var(--cream2);border:1px solid var(--border);font-size:.7rem;color:var(--text-light)}
+.pm-actions{display:flex;flex-direction:column;gap:.7rem}
+.pm-btn-cart{width:100%;padding:1rem;background:var(--dark);color:var(--white);border:none;font-family:'Almarai',sans-serif;font-size:.92rem;font-weight:700;cursor:pointer;transition:all .3s}
+.pm-btn-cart:hover{background:var(--gold)}
+.pm-btn-row{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.pm-btn-sm{padding:.75rem;border:1px solid var(--border);background:transparent;font-family:'Almarai',sans-serif;font-size:.78rem;color:var(--text-light);cursor:pointer;transition:all .3s}
+.pm-btn-sm:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ─── MAP STRIP ─── */
+.map-strip{position:relative;border-top:1px solid var(--border)}
+.map-pin-card{position:absolute;top:50%;right:3rem;transform:translateY(-50%);background:var(--white);padding:1.4rem 1.8rem;box-shadow:0 10px 40px rgba(0,0,0,.15);border-bottom:3px solid var(--gold);display:flex;align-items:flex-start;gap:1rem;z-index:2;min-width:280px}
+.map-pin-icon{font-size:1.5rem;flex-shrink:0}
+.map-pin-name{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--dark);font-weight:600;margin-bottom:.3rem}
+.map-pin-addr{font-size:.78rem;color:var(--text-light);margin-bottom:.5rem}
+.map-pin-link{font-size:.72rem;color:var(--gold);text-decoration:none;letter-spacing:.5px;transition:opacity .3s}
+.map-pin-link:hover{opacity:.7}
+
+@media(max-width:900px){
+  .proj-modal-inner,.pm-inner{grid-template-columns:1fr}
+  .proj-img-side{min-height:250px}
+  .pm-img{min-height:240px}
+  .map-pin-card{position:relative;top:auto;right:auto;transform:none;margin:1rem;box-shadow:none;border:1px solid var(--border)}
+  .harrow{display:none}
+}
+
+/* ─── NAV ─── */
+nav{position:fixed;top:38px;width:100%;z-index:9000;padding:1.2rem 4rem;display:flex;justify-content:space-between;align-items:center;transition:all .5s}
+nav.scrolled{background:rgba(254,252,248,.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:.8rem 4rem;box-shadow:0 4px 30px rgba(0,0,0,.06)}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+.logo-mark{width:50px;height:50px;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--gold);font-weight:700;transition:all .4s;flex-shrink:0}
+nav.scrolled .logo-mark{background:var(--gold);color:var(--white)}
+.logo-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600;color:var(--white);line-height:1.1;transition:color .4s}
+nav.scrolled .logo-name{color:var(--dark)}
+.logo-tagline{font-size:.58rem;font-weight:300;letter-spacing:3px;color:rgba(255,255,255,.7);transition:color .4s}
+nav.scrolled .logo-tagline{color:var(--text-light)}
+.nav-center{display:flex;gap:2rem;list-style:none}
+.nav-center a{font-size:.8rem;letter-spacing:.5px;font-weight:400;color:rgba(255,255,255,.85);text-decoration:none;transition:color .3s}
+nav.scrolled .nav-center a{color:var(--text-light)}
+.nav-center a:hover{color:var(--gold)}
+.nav-right{display:flex;align-items:center;gap:.8rem}
+.nav-btn{padding:.6rem 1.6rem;background:var(--gold);color:var(--white);font-family:'Almarai',sans-serif;font-size:.8rem;font-weight:700;border:none;cursor:pointer;text-decoration:none;display:inline-block;transition:all .3s}
+.nav-btn:hover{background:var(--gold2);transform:translateY(-1px)}
+.nav-btn-ghost{padding:.6rem 1.6rem;border:1px solid rgba(255,255,255,.4);color:var(--white);font-family:'Almarai',sans-serif;font-size:.8rem;background:transparent;cursor:pointer;text-decoration:none;transition:all .3s}
+nav.scrolled .nav-btn-ghost{border-color:var(--border);color:var(--text-light)}
+.nav-btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ─── HERO ─── */
+.hero{height:100vh;min-height:700px;position:relative;overflow:hidden;display:flex;align-items:center}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(160deg,#1C1814 0%,#2D2620 40%,#1C1814 100%)}
+.hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(0,0,0,.65) 0%,rgba(0,0,0,.3) 60%,rgba(0,0,0,.1) 100%)}
+.hero-vein{position:absolute;inset:0;z-index:0;background:linear-gradient(28deg,transparent 38%,rgba(200,185,160,.05) 39%,transparent 41%),linear-gradient(140deg,transparent 55%,rgba(180,165,140,.04) 56%,transparent 58%)}
+
+.hero-panel{position:absolute;left:0;top:0;bottom:0;width:40%;z-index:2;display:grid;grid-template-rows:55% 45%;gap:3px;opacity:.6;mix-blend-mode:luminosity}
+.panel-piece{width:100%;height:100%}
+.panel-1{background:linear-gradient(135deg,#E8E2D8 0%,#C8C0B0 50%,#D8D0C0 100%);position:relative}
+.panel-1::before{content:'';position:absolute;inset:0;background:linear-gradient(28deg,transparent 40%,rgba(150,140,125,.35) 41%,transparent 43%),linear-gradient(115deg,transparent 60%,rgba(130,120,105,.2) 61%,transparent 63%)}
+.panel-2{background:linear-gradient(135deg,#1C1814 0%,#2A2015 50%,#1C1410 100%)}
+
+.hero-content{position:relative;z-index:3;padding:0 4rem 0 2rem;max-width:640px;margin-right:auto}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:.8rem;margin-bottom:1.8rem;opacity:0;animation:fadeUp 1s .3s forwards}
+.ey-line{width:35px;height:1px;background:var(--gold)}
+.ey-text{font-size:.68rem;letter-spacing:4px;color:var(--gold);text-transform:uppercase}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,5.5vw,5.5rem);font-weight:300;line-height:1.1;color:var(--white);margin-bottom:1.5rem;opacity:0;animation:fadeUp 1s .5s forwards}
+.hero h1 em{font-style:italic;color:var(--gold2)}
+.hero h1 strong{font-weight:700;display:block}
+.hero-desc{font-size:.95rem;color:rgba(255,255,255,.6);line-height:1.9;font-weight:300;max-width:420px;margin-bottom:.8rem;opacity:0;animation:fadeUp 1s .7s forwards}
+.hero-address{display:inline-flex;align-items:center;gap:.5rem;color:var(--gold2);font-size:.8rem;margin-bottom:2rem;opacity:0;animation:fadeUp 1s .75s forwards}
+.hero-actions{display:flex;gap:1rem;align-items:center;opacity:0;animation:fadeUp 1s .9s forwards;flex-wrap:wrap}
+.btn-gold{padding:.95rem 2.3rem;background:var(--gold);color:var(--white);font-family:'Almarai',sans-serif;font-size:.88rem;font-weight:700;border:none;cursor:pointer;text-decoration:none;transition:all .35s}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-3px);box-shadow:0 12px 35px rgba(184,150,62,.45)}
+.btn-outline-w{padding:.95rem 2.3rem;border:1px solid rgba(255,255,255,.4);color:var(--white);font-size:.88rem;font-weight:400;background:transparent;cursor:pointer;text-decoration:none;transition:all .35s;font-family:'Almarai',sans-serif}
+.btn-outline-w:hover{border-color:var(--gold);color:var(--gold)}
+
+/* Hero strip */
+.hero-strip{position:absolute;bottom:0;left:0;right:0;z-index:4;display:flex;background:rgba(254,252,248,.96);backdrop-filter:blur(10px);border-top:1px solid var(--border)}
+.strip-item{flex:1;padding:1.3rem 1.5rem;display:flex;align-items:center;gap:.9rem;border-left:1px solid var(--border);transition:background .3s;cursor:default}
+.strip-item:last-child{border-left:none}
+.strip-item:hover{background:var(--cream)}
+.strip-icon{font-size:1.4rem;flex-shrink:0}
+.strip-lbl{font-size:.65rem;letter-spacing:2px;color:var(--text-light);margin-bottom:.15rem}
+.strip-val{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:600;color:var(--dark)}
+
+/* ─── MARQUEE ─── */
+.marquee-wrap{background:var(--dark);padding:.9rem 0;overflow:hidden}
+.marquee-track{display:flex;gap:2.5rem;animation:marquee 28s linear infinite;width:max-content}
+.mq-item{font-family:'Cormorant Garamond',serif;font-size:.95rem;font-style:italic;color:rgba(255,255,255,.3);white-space:nowrap;display:flex;align-items:center;gap:.8rem}
+.mq-dot{color:var(--gold);font-size:.45rem}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ─── SECTIONS ─── */
+.sec{padding:6rem 4rem}
+.sec-sm{padding:4rem 4rem}
+.label{display:inline-flex;align-items:center;gap:.7rem;margin-bottom:1.2rem}
+.lbl-line{width:28px;height:1px;background:var(--gold)}
+.lbl-txt{font-size:.66rem;letter-spacing:4px;color:var(--gold);text-transform:uppercase}
+.heading{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.8vw,3.6rem);font-weight:400;line-height:1.15;color:var(--dark)}
+.heading em{font-style:italic;color:var(--stone-dark)}
+.subtext{font-size:.92rem;color:var(--text-light);line-height:1.9;font-weight:300;max-width:480px}
+
+/* ─── CATEGORIES ─── */
+.cats-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:280px 280px;gap:10px;margin-top:3.5rem}
+.cat-c{position:relative;overflow:hidden;cursor:pointer}
+.cat-c:first-child{grid-row:1/3}
+.cat-inner{width:100%;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem;position:relative;min-height:280px}
+.mat-cala{background:linear-gradient(135deg,#E8E2D8 0%,#D8D0C2 30%,#E2DAC8 60%,#D0C8B5 100%)}
+.mat-nero{background:linear-gradient(135deg,#1A1810 0%,#252018 40%,#1C1A12 70%,#141210 100%)}
+.mat-trav{background:linear-gradient(135deg,#C8A870 0%,#B89860 30%,#D4B880 60%,#C0A068 100%)}
+.mat-sink{background:linear-gradient(135deg,#C8C0B0 0%,#D5CEC0 50%,#C0B8A8 100%)}
+.mat-stone{background:linear-gradient(135deg,#2A2A2A 0%,#353530 40%,#2A2A2A 70%,#202020 100%)}
+.mat-cala::before,.mat-nero::before{content:'';position:absolute;inset:0;background:linear-gradient(25deg,transparent 45%,rgba(170,160,145,.38) 46%,rgba(170,160,145,.18) 48%,transparent 49%),linear-gradient(65deg,transparent 30%,rgba(160,150,135,.25) 31%,transparent 33%)}
+.cat-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.78) 0%,rgba(0,0,0,.18) 55%,transparent 100%);transition:all .5s}
+.cat-c:hover .cat-ov{background:linear-gradient(to top,rgba(0,0,0,.9) 0%,rgba(0,0,0,.35) 65%,rgba(0,0,0,.05) 100%)}
+.cat-con{position:relative;z-index:2}
+.cat-num{font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:3px;color:var(--gold);margin-bottom:.4rem;opacity:.8}
+.cat-name{font-family:'Cormorant Garamond',serif;font-size:1.75rem;font-weight:400;color:var(--white);line-height:1.2;margin-bottom:.5rem;transition:transform .4s}
+.cat-c:hover .cat-name{transform:translateY(-4px)}
+.cat-tag{font-size:.78rem;color:rgba(255,255,255,.5);font-weight:300;max-height:0;overflow:hidden;transition:max-height .5s,opacity .5s;opacity:0}
+.cat-c:hover .cat-tag{max-height:60px;opacity:1}
+.cat-arr{margin-top:1rem;display:inline-flex;align-items:center;gap:.5rem;color:var(--gold);font-size:.72rem;letter-spacing:1.5px;opacity:0;transform:translateY(8px);transition:all .4s .1s}
+.cat-c:hover .cat-arr{opacity:1;transform:translateY(0)}
+
+/* ─── PRODUCTS ─── */
+.prod-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:2.5rem;gap:1.5rem;flex-wrap:wrap}
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap}
+.pill{padding:.42rem 1.3rem;border:1px solid var(--border);background:transparent;font-family:'Almarai',sans-serif;font-size:.75rem;color:var(--text-light);cursor:pointer;transition:all .3s}
+.pill:hover,.pill.active{border-color:var(--gold);background:var(--gold);color:var(--white)}
+
+/* Sub-filters (color, origin, use) */
+.adv-filters{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-bottom:2rem;padding:1rem 1.5rem;background:var(--cream);border:1px solid var(--border)}
+.adv-lbl{font-size:.7rem;letter-spacing:2px;color:var(--text-light)}
+.adv-sel{padding:.35rem .8rem;border:1px solid var(--border);background:var(--white);font-family:'Almarai',sans-serif;font-size:.75rem;color:var(--text);outline:none;cursor:pointer;transition:border-color .3s}
+.adv-sel:focus{border-color:var(--gold)}
+
+/* Search bar */
+.search-wrap{position:relative;width:280px}
+.search-input{width:100%;padding:.65rem 2.5rem .65rem 1rem;border:1px solid var(--border);background:var(--white);font-family:'Almarai',sans-serif;font-size:.82rem;color:var(--text);outline:none;transition:border-color .3s;direction:rtl}
+.search-input:focus{border-color:var(--gold)}
+.search-icon{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--text-light);font-size:.9rem;pointer-events:none}
+
+.prods-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border)}
+.prod-card{background:var(--white);overflow:hidden;cursor:pointer;transition:all .4s;position:relative}
+.prod-card:hover{z-index:2;box-shadow:0 20px 60px rgba(0,0,0,.14);transform:translateY(-4px) scale(1.01)}
+.prod-img{height:195px;overflow:hidden;position:relative}
+.prod-img-bg{width:100%;height:100%;transition:transform .7s ease;position:relative}
+.prod-card:hover .prod-img-bg{transform:scale(1.1)}
+/* Swatches */
+.sw-cala{background:linear-gradient(135deg,#F0EDE8 0%,#E0D8CC 30%,#EDE8E0 60%,#D8D0C0 100%)}
+.sw-nero{background:linear-gradient(135deg,#1A1818 0%,#252222 40%,#1E1C1A 70%,#141412 100%)}
+.sw-trav{background:linear-gradient(135deg,#C8A870 0%,#B89860 30%,#D0B070 60%,#C0A060 100%)}
+.sw-emp{background:linear-gradient(135deg,#4A3020 0%,#5A3C28 40%,#4A3020 70%,#3D2818 100%)}
+.sw-onyx{background:linear-gradient(135deg,#E8E5E0 0%,#F0EDE8 40%,#E0DDD8 70%,#D8D5D0 100%)}
+.sw-bsl{background:linear-gradient(135deg,#2A2A2A 0%,#353535 40%,#2A2A2A 70%,#202020 100%)}
+.sw-cgr{background:linear-gradient(135deg,#C0BDB8 0%,#D0CDC8 40%,#C8C5C0 100%)}
+.sw-brec{background:linear-gradient(135deg,#D4C0A0 0%,#C8B090 40%,#D0BC9E 100%)}
+.sw-wh{background:linear-gradient(135deg,#F5F3EE,#E8E3DC,#F0EBE4)}
+.sw-grn{background:linear-gradient(135deg,#3A4A35,#4A5A40,#3A4530)}
+.sw-pink{background:linear-gradient(135deg,#E0C8C0,#D0B8B0,#C8ACA4)}
+.vein-w{position:absolute;inset:0;background:linear-gradient(28deg,transparent 40%,rgba(150,140,130,.3) 41%,transparent 43%)}
+.vein-d{position:absolute;inset:0;background:linear-gradient(28deg,transparent 44%,rgba(210,200,185,.1) 45%,transparent 47%)}
+.vein-b{position:absolute;inset:0;background:linear-gradient(28deg,transparent 38%,rgba(190,160,120,.25) 39%,transparent 41%)}
+
+.badge-new{position:absolute;top:10px;right:10px;background:var(--gold);color:var(--white);font-size:.58rem;letter-spacing:2px;padding:.22rem .65rem;z-index:2}
+.badge-hot{position:absolute;top:10px;right:10px;background:var(--dark);color:var(--white);font-size:.58rem;letter-spacing:2px;padding:.22rem .65rem;z-index:2}
+.badge-sample{position:absolute;top:10px;left:10px;background:var(--green);color:var(--white);font-size:.58rem;letter-spacing:1px;padding:.22rem .65rem;z-index:2}
+
+.prod-info{padding:1.3rem 1.4rem}
+.prod-cat{font-size:.62rem;letter-spacing:2.5px;color:var(--gold);text-transform:uppercase;margin-bottom:.35rem}
+.prod-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;color:var(--dark);margin-bottom:.28rem;line-height:1.3}
+.prod-meta{font-size:.72rem;color:var(--text-light);margin-bottom:.8rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.prod-meta span{display:flex;align-items:center;gap:.25rem}
+.prod-foot{display:flex;justify-content:space-between;align-items:center;padding-top:.9rem;border-top:1px solid var(--border)}
+.prod-price{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600;color:var(--dark)}
+.prod-price small{font-family:'Almarai',sans-serif;font-size:.68rem;color:var(--text-light);font-weight:300}
+.prod-actions{display:flex;gap:.4rem}
+.btn-cart{width:32px;height:32px;border:1px solid var(--gold);background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:.9rem;color:var(--gold);transition:all .3s}
+.btn-cart:hover{background:var(--gold);color:var(--white);transform:rotate(90deg)}
+.btn-sample{width:32px;height:32px;border:1px solid var(--green);background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:.85rem;color:var(--green);transition:all .3s;title:"طلب عينة"}
+.btn-sample:hover{background:var(--green);color:var(--white)}
+.btn-quote-sm{padding:.3rem .7rem;border:1px solid var(--stone);background:transparent;font-family:'Almarai',sans-serif;font-size:.65rem;color:var(--stone-dark);cursor:pointer;transition:all .3s;white-space:nowrap}
+.btn-quote-sm:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ─── CALCULATOR ─── */
+#calculator{background:var(--dark)}
+.calc-layout{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.calc-intro .heading{color:var(--white)}
+.calc-intro .heading em{color:var(--gold2)}
+.calc-intro .subtext{color:rgba(255,255,255,.5);margin-top:1.2rem}
+.calc-features{margin-top:2.5rem;display:grid;gap:1rem}
+.calc-feat-item{display:flex;gap:1rem;align-items:flex-start;padding:1.2rem;border:1px solid rgba(255,255,255,.06);transition:background .3s}
+.calc-feat-item:hover{background:rgba(255,255,255,.03)}
+.cfi-icon{font-size:1.3rem;color:var(--gold);flex-shrink:0;margin-top:.1rem}
+.cfi-text h5{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--cream);margin-bottom:.3rem}
+.cfi-text p{font-size:.78rem;color:rgba(255,255,255,.4);line-height:1.7;font-weight:300}
+
+.calc-widget{background:#22201A;border:1px solid rgba(184,150,62,.2);padding:2.5rem}
+.calc-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--gold);margin-bottom:.4rem}
+.calc-sub{font-size:.78rem;color:rgba(255,255,255,.4);margin-bottom:2rem}
+.calc-tabs{display:flex;margin-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.ctab{padding:.65rem 1.2rem;background:transparent;border:none;font-family:'Almarai',sans-serif;font-size:.78rem;color:rgba(255,255,255,.4);cursor:pointer;transition:all .3s;border-bottom:2px solid transparent;margin-bottom:-1px}
+.ctab.active{color:var(--gold);border-bottom-color:var(--gold)}
+.ctab-content{display:none}
+.ctab-content.active{display:block}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.cg{margin-bottom:.8rem}
+.cg label{display:block;font-size:.68rem;letter-spacing:1.5px;color:rgba(255,255,255,.4);margin-bottom:.4rem}
+.cg input,.cg select{width:100%;padding:.75rem 1rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);font-family:'Almarai',sans-serif;font-size:.88rem;color:var(--white);outline:none;transition:border-color .3s;direction:rtl}
+.cg input:focus,.cg select:focus{border-color:var(--gold)}
+.cg select option{background:#22201A}
+.calc-btn{width:100%;padding:1rem;background:var(--gold);color:var(--dark);border:none;font-family:'Almarai',sans-serif;font-size:.95rem;font-weight:700;cursor:pointer;transition:all .3s;margin-top:.5rem}
+.calc-btn:hover{background:var(--gold2)}
+.calc-result{margin-top:1.5rem;padding:1.5rem;background:rgba(184,150,62,.08);border:1px solid rgba(184,150,62,.2);display:none}
+.calc-result.show{display:block}
+.result-row{display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.result-row:last-child{border:none;padding-top:.8rem;margin-top:.3rem}
+.result-lbl{font-size:.78rem;color:rgba(255,255,255,.5)}
+.result-val{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--gold);font-weight:600}
+.result-total .result-lbl{color:var(--gold2);font-size:.82rem}
+.result-total .result-val{font-size:1.4rem}
+.result-note{font-size:.7rem;color:rgba(255,255,255,.3);margin-top:.8rem;text-align:center;line-height:1.6}
+
+/* ─── AR PREVIEW ─── */
+#ar-section{background:var(--cream2)}
+.ar-layout{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.ar-phone-wrap{position:relative;display:flex;justify-content:center}
+.ar-phone{width:270px;height:540px;background:var(--dark);border-radius:40px;border:8px solid #2a2820;position:relative;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.ar-screen{width:100%;height:100%;position:relative;background:linear-gradient(160deg,#D8CFC0 0%,#C8BFB0 50%,#D0C7B8 100%)}
+.ar-screen::before{content:'';position:absolute;inset:0;background:linear-gradient(25deg,transparent 38%,rgba(150,140,125,.35) 39%,transparent 41%),linear-gradient(115deg,transparent 58%,rgba(130,120,108,.2) 59%,transparent 61%)}
+.ar-overlay-ui{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:1rem}
+.ar-top-bar{display:flex;justify-content:space-between;align-items:center}
+.ar-badge{background:rgba(0,0,0,.6);color:var(--white);font-size:.55rem;padding:.25rem .6rem;letter-spacing:1px}
+.ar-corner{width:20px;height:20px;border:2px solid var(--gold)}
+.ar-corner.tl{border-right:none;border-bottom:none}
+.ar-corner.tr{border-left:none;border-bottom:none}
+.ar-corners{display:flex;justify-content:space-between}
+.ar-bottom{background:rgba(0,0,0,.5);backdrop-filter:blur(8px);padding:.8rem;display:grid;grid-template-columns:repeat(4,1fr);gap:.3rem}
+.ar-swatch-btn{height:30px;cursor:pointer;transition:transform .3s;border:2px solid transparent}
+.ar-swatch-btn.sel{border-color:var(--gold);transform:scale(1.1)}
+.ar-swatch-btn:nth-child(1){background:linear-gradient(135deg,#F0EDE8,#D8D0C0)}
+.ar-swatch-btn:nth-child(2){background:linear-gradient(135deg,#1A1818,#252222)}
+.ar-swatch-btn:nth-child(3){background:linear-gradient(135deg,#C8A870,#B89860)}
+.ar-swatch-btn:nth-child(4){background:linear-gradient(135deg,#4A3020,#5A3C28)}
+.ar-phone-glow{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(184,150,62,.12) 0%,transparent 70%);pointer-events:none}
+.ar-float-badge{position:absolute;top:40%;left:-70px;background:var(--white);padding:1rem 1.2rem;box-shadow:0 10px 30px rgba(0,0,0,.12);border-right:3px solid var(--gold)}
+.ar-float-badge .num{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--gold);font-weight:700}
+.ar-float-badge .txt{font-size:.65rem;color:var(--text-light);letter-spacing:1px}
+
+.ar-content .heading{color:var(--dark)}
+.ar-steps{margin-top:2.5rem;display:grid;gap:1.2rem}
+.ar-step{display:flex;gap:1.2rem;align-items:flex-start;padding:1.3rem;background:var(--white);border:1px solid var(--border);transition:all .3s;cursor:pointer}
+.ar-step:hover{border-color:var(--gold);transform:translateX(-4px)}
+.ar-step-num{width:36px;height:36px;background:rgba(184,150,62,.1);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--gold);flex-shrink:0;transition:all .3s}
+.ar-step:hover .ar-step-num{background:var(--gold);color:var(--white)}
+.ar-step h5{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--dark);margin-bottom:.3rem}
+.ar-step p{font-size:.78rem;color:var(--text-light);line-height:1.7;font-weight:300}
+.ar-cta-btn{margin-top:2rem;display:inline-flex;align-items:center;gap:.8rem;padding:1rem 2rem;background:var(--dark);color:var(--white);text-decoration:none;font-family:'Almarai',sans-serif;font-size:.85rem;font-weight:700;transition:all .3s;border:none;cursor:pointer}
+.ar-cta-btn:hover{background:var(--gold)}
+
+/* ─── SAMPLES ─── */
+#samples{background:var(--white)}
+.samples-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:center}
+.samples-visual{position:relative}
+.samples-grid-vis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.samp-tile{height:110px;position:relative;overflow:hidden;cursor:pointer;transition:all .3s}
+.samp-tile:hover{transform:scale(1.05);z-index:2;box-shadow:0 8px 25px rgba(0,0,0,.2)}
+.samp-tile.selected{outline:3px solid var(--gold);outline-offset:2px}
+.samp-tile-lbl{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,.6);padding:.3rem .5rem;font-size:.6rem;letter-spacing:1px;color:var(--white);text-align:center;opacity:0;transition:opacity .3s}
+.samp-tile:hover .samp-tile-lbl{opacity:1}
+.samples-form{background:var(--cream);border:1px solid var(--border);padding:2.5rem}
+.sf-title{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--dark);margin-bottom:.3rem}
+.sf-sub{font-size:.78rem;color:var(--text-light);margin-bottom:1.8rem}
+.sf-selected{padding:.8rem 1rem;background:rgba(184,150,62,.08);border:1px solid rgba(184,150,62,.2);margin-bottom:1.2rem;min-height:50px}
+.sf-selected-lbl{font-size:.62rem;letter-spacing:2px;color:var(--gold);margin-bottom:.3rem}
+.sf-selected-items{font-size:.82rem;color:var(--dark);min-height:20px}
+.fg{margin-bottom:.9rem}
+.fg label{display:block;font-size:.68rem;letter-spacing:1.5px;color:var(--text-light);margin-bottom:.4rem}
+.fg input,.fg select{width:100%;padding:.75rem 1rem;border:1px solid var(--border);background:var(--white);font-family:'Almarai',sans-serif;font-size:.88rem;color:var(--dark);outline:none;transition:border-color .3s;direction:rtl}
+.fg input:focus,.fg select:focus{border-color:var(--gold)}
+.fg select option{background:var(--white)}
+.sf-note{font-size:.72rem;color:var(--text-light);margin-bottom:1rem;padding:.6rem;background:rgba(52,152,219,.07);border-right:2px solid var(--blue)}
+.sf-submit{width:100%;padding:1rem;background:var(--dark);color:var(--white);border:none;font-family:'Almarai',sans-serif;font-size:.92rem;font-weight:700;cursor:pointer;transition:all .3s}
+.sf-submit:hover{background:var(--gold)}
+
+/* ─── QUOTE REQUEST ─── */
+#quote{background:var(--cream2)}
+.quote-layout{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:start}
+.quote-info h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--dark);margin-bottom:1rem}
+.quote-info p{font-size:.88rem;color:var(--text-light);line-height:1.9;font-weight:300;margin-bottom:2rem}
+.quote-plans{display:grid;gap:.8rem}
+.qp{padding:1.2rem 1.5rem;background:var(--white);border:1px solid var(--border);transition:all .3s;cursor:default}
+.qp:hover{border-color:var(--gold)}
+.qp-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:.4rem}
+.qp-name{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--dark)}
+.qp-badge{font-size:.6rem;letter-spacing:1.5px;padding:.2rem .6rem;background:rgba(184,150,62,.1);color:var(--gold);border:1px solid rgba(184,150,62,.3)}
+.qp-desc{font-size:.75rem;color:var(--text-light);font-weight:300}
+.bnpl-badges{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.5rem}
+.bnpl-badge{padding:.4rem 1rem;border:1px solid var(--border);font-size:.7rem;color:var(--text-light);display:flex;align-items:center;gap:.4rem;transition:all .3s}
+.bnpl-badge:hover{border-color:var(--gold);color:var(--gold)}
+
+.quote-form{background:var(--white);padding:2.8rem;border:1px solid var(--border)}
+.qf-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--dark);margin-bottom:.3rem}
+.qf-sub{font-size:.78rem;color:var(--text-light);margin-bottom:2rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.fg textarea{width:100%;padding:.75rem 1rem;border:1px solid var(--border);background:var(--cream);font-family:'Almarai',sans-serif;font-size:.88rem;color:var(--dark);outline:none;transition:border-color .3s;height:90px;resize:vertical;direction:rtl}
+.fg textarea:focus{border-color:var(--gold)}
+.qf-submit{width:100%;padding:1.05rem;background:var(--dark);color:var(--white);border:none;font-family:'Almarai',sans-serif;font-size:.92rem;font-weight:700;cursor:pointer;transition:all .3s;margin-top:.3rem}
+.qf-submit:hover{background:var(--gold)}
+
+/* ─── GALLERY ─── */
+#gallery{background:var(--white)}
+.gal-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:3rem}
+.gal-masonry{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:75px;gap:8px}
+.gal-item{position:relative;overflow:hidden;cursor:pointer}
+.gal-item:nth-child(1){grid-column:span 5;grid-row:span 5}
+.gal-item:nth-child(2){grid-column:span 4;grid-row:span 3}
+.gal-item:nth-child(3){grid-column:span 3;grid-row:span 3}
+.gal-item:nth-child(4){grid-column:span 4;grid-row:span 2}
+.gal-item:nth-child(5){grid-column:span 3;grid-row:span 2}
+.gal-item:nth-child(6){grid-column:span 7;grid-row:span 3}
+.gal-inner{width:100%;height:100%;transition:transform .8s ease;position:relative}
+.gal-item:hover .gal-inner{transform:scale(1.07)}
+.g1{background:linear-gradient(135deg,#E8E2D8,#C8C0B0,#D8D0C0)}
+.g1::before{content:'';position:absolute;inset:0;background:linear-gradient(28deg,transparent 40%,rgba(150,140,125,.35) 41%,transparent 43%)}
+.g2{background:linear-gradient(135deg,#1C1814,#2A2015,#1C1410)}
+.g3{background:linear-gradient(135deg,#C8A870,#B89860,#D0B070)}
+.g4{background:linear-gradient(135deg,#4A3020,#5A3C28,#4A2818)}
+.g5{background:linear-gradient(135deg,#C0BDB8,#D0CDC8,#C8C5C0)}
+.g6{background:linear-gradient(135deg,#D8D0C0,#C8C0B0,#D5CCC0)}
+.gal-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(20,15,10,.88) 0%,transparent 60%);opacity:0;transition:opacity .4s;display:flex;flex-direction:column;justify-content:flex-end;padding:1.3rem}
+.gal-item:hover .gal-ov{opacity:1}
+.gal-title{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--white)}
+.gal-sub{font-size:.68rem;color:var(--gold);margin-top:.2rem}
+
+/* ─── WHY US ─── */
+#why{background:var(--dark)}
+.why-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.why-left .heading{color:var(--white)}
+.why-left .heading em{color:var(--gold2)}
+.why-left .subtext{color:rgba(255,255,255,.45);margin-top:1.5rem}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.06);margin-top:3rem}
+.wf{padding:1.8rem;background:var(--dark);transition:background .3s}
+.wf:hover{background:#22201A}
+.wf-icon{width:42px;height:42px;border:1px solid rgba(184,150,62,.35);display:flex;align-items:center;justify-content:center;font-size:1.1rem;margin-bottom:1.1rem;transition:all .3s}
+.wf:hover .wf-icon{border-color:var(--gold);background:rgba(184,150,62,.1)}
+.wf h4{font-family:'Cormorant Garamond',serif;font-size:1.05rem;color:var(--cream);margin-bottom:.5rem}
+.wf p{font-size:.78rem;color:rgba(255,255,255,.38);line-height:1.8;font-weight:300}
+.why-right{position:relative;height:560px}
+.wimg-main{position:absolute;top:0;right:0;width:75%;height:78%;overflow:hidden}
+.wimg-accent{position:absolute;bottom:0;left:0;width:54%;height:44%;overflow:hidden;border:6px solid var(--dark)}
+.wimg-fill{width:100%;height:100%;transition:transform .8s}
+.wimg-main:hover .wimg-fill,.wimg-accent:hover .wimg-fill{transform:scale(1.06)}
+.wmb{background:linear-gradient(135deg,#E8E2D8,#C8C0B0,#D8D0C0);position:relative}
+.wmb::before{content:'';position:absolute;inset:0;background:linear-gradient(28deg,transparent 40%,rgba(150,140,125,.35) 41%,transparent 43%)}
+.wmd{background:linear-gradient(135deg,#1C1814,#2D2620,#1C1410)}
+.why-stat{position:absolute;top:55%;left:-14%;background:var(--gold);padding:1.4rem 1.8rem;z-index:3}
+.why-stat-num{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:700;color:var(--dark);line-height:1}
+.why-stat-lbl{font-size:.65rem;letter-spacing:2px;color:var(--dark2)}
+
+/* ─── PROCESS ─── */
+#process{background:var(--cream2)}
+.process-track{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--border);margin-top:3.5rem}
+.ps{padding:2.5rem 2rem;border-left:1px solid var(--border);position:relative;overflow:hidden;transition:background .4s}
+.ps:first-child{border-left:none}
+.ps:hover{background:var(--white)}
+.ps-num{font-family:'Cormorant Garamond',serif;font-size:5rem;font-weight:300;color:rgba(180,160,130,.13);position:absolute;top:.5rem;left:1rem;line-height:1;pointer-events:none}
+.ps-icon{width:46px;height:46px;border:1px solid var(--stone);display:flex;align-items:center;justify-content:center;font-size:1.2rem;margin-bottom:1.3rem;position:relative;z-index:1;transition:all .3s}
+.ps:hover .ps-icon{border-color:var(--gold);background:var(--gold);color:var(--white)}
+.ps h4{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:600;color:var(--dark);margin-bottom:.7rem;position:relative;z-index:1}
+.ps p{font-size:.78rem;color:var(--text-light);line-height:1.8;font-weight:300;position:relative;z-index:1}
+
+/* ─── TESTIMONIALS ─── */
+#testi{background:var(--white)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3.5rem}
+.tc{padding:2.2rem;border:1px solid var(--border);transition:all .4s;position:relative}
+.tc:hover{border-color:var(--stone);box-shadow:0 10px 40px rgba(0,0,0,.07);transform:translateY(-4px)}
+.tc-stars{color:var(--gold);font-size:.75rem;margin-bottom:.8rem;letter-spacing:2px}
+.tc-quote{font-family:'Cormorant Garamond',serif;font-size:3.5rem;line-height:.8;color:var(--stone);opacity:.25;margin-bottom:.8rem}
+.tc-text{font-family:'Cormorant Garamond',serif;font-size:1rem;font-style:italic;color:var(--text);line-height:1.8;margin-bottom:1.5rem}
+.tc-auth{display:flex;align-items:center;gap:.9rem}
+.tc-av{width:40px;height:40px;background:var(--stone);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--white);font-weight:700}
+.tc-name{font-size:.82rem;font-weight:700;color:var(--dark)}
+.tc-role{font-size:.7rem;color:var(--text-light)}
+
+/* ─── CTA BANNER ─── */
+.cta-strip{background:var(--dark);padding:4.5rem 4rem;display:flex;justify-content:space-between;align-items:center;gap:3rem;position:relative;overflow:hidden}
+.cta-strip::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 50%,rgba(184,150,62,.08) 0%,transparent 60%)}
+.cta-strip .heading{color:var(--white);font-size:2rem}
+.cta-strip .heading em{color:var(--gold2)}
+.cta-strip p{color:rgba(255,255,255,.45);margin-top:.6rem;font-size:.88rem}
+.cta-btns{display:flex;gap:.9rem;flex-shrink:0;position:relative;z-index:1}
+
+/* ─── CONTACT ─── */
+#contact{background:var(--cream)}
+.contact-layout{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:start}
+.ci-items{display:grid;gap:.8rem;margin-top:2rem}
+.ci{display:flex;gap:.9rem;align-items:center;padding:1.1rem 1.4rem;background:var(--white);border:1px solid var(--border);transition:all .3s}
+.ci:hover{border-color:var(--gold)}
+.ci-icon{font-size:1.1rem;color:var(--gold);flex-shrink:0}
+.ci-lbl{font-size:.62rem;letter-spacing:2px;color:var(--text-light);margin-bottom:.15rem}
+.ci-val{font-size:.88rem;color:var(--dark)}
+.contact-form{background:var(--white);padding:2.8rem;border:1px solid var(--border)}
+.cf-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--dark);margin-bottom:.3rem}
+.cf-sub{font-size:.78rem;color:var(--text-light);margin-bottom:2rem}
+.cf-submit{width:100%;padding:1.05rem;background:var(--dark);color:var(--white);border:none;font-family:'Almarai',sans-serif;font-size:.92rem;font-weight:700;cursor:pointer;transition:all .3s;margin-top:.3rem}
+.cf-submit:hover{background:var(--gold)}
+
+/* ─── FOOTER ─── */
+footer{background:var(--black);padding:4rem 4rem 2rem}
+.ft-grid{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.ft-brand .logo-name{font-size:1.5rem;color:var(--cream);display:block}
+.ft-brand p{font-size:.78rem;color:rgba(255,255,255,.3);line-height:1.9;margin-top:1rem;font-weight:300}
+.ft-brand address{font-size:.75rem;color:rgba(255,255,255,.25);line-height:1.8;margin-top:.8rem;font-style:normal}
+.socials{display:flex;gap:.6rem;margin-top:1.3rem}
+.soc{width:34px;height:34px;border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.3);font-size:.8rem;text-decoration:none;transition:all .3s}
+.soc:hover{border-color:var(--gold);color:var(--gold)}
+.ft-col h6{font-family:'Cormorant Garamond',serif;font-size:.95rem;color:var(--cream);margin-bottom:1.3rem;padding-bottom:.6rem;border-bottom:1px solid rgba(255,255,255,.07)}
+.ft-links{list-style:none;display:grid;gap:.6rem}
+.ft-links a{font-size:.75rem;color:rgba(255,255,255,.28);text-decoration:none;transition:color .3s;font-weight:300}
+.ft-links a:hover{color:var(--gold)}
+.ft-bottom{border-top:1px solid rgba(255,255,255,.07);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center}
+.ft-bottom p{font-size:.72rem;color:rgba(255,255,255,.18)}
+.ft-bottom span{color:var(--gold)}
+
+/* ─── FLOATING ─── */
+.fl-cart{position:fixed;bottom:2rem;left:2rem;z-index:8000}
+.fl-cart-btn{width:52px;height:52px;background:var(--dark);border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--white);cursor:pointer;transition:all .3s;position:relative;box-shadow:0 8px 25px rgba(0,0,0,.3)}
+.fl-cart-btn:hover{background:var(--gold);border-color:var(--gold)}
+.cart-badge{position:absolute;top:-6px;right:-6px;width:20px;height:20px;background:var(--gold);border-radius:50%;font-size:.62rem;color:var(--dark);font-weight:700;display:flex;align-items:center;justify-content:center}
+.fl-wa{position:fixed;bottom:2rem;right:2rem;z-index:8000}
+.wa-btn{width:52px;height:52px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 25px rgba(37,211,102,.4);text-decoration:none;animation:waBeat 2s ease-in-out infinite;transition:transform .3s}
+.wa-btn:hover{transform:scale(1.12)}
+@keyframes waBeat{0%,100%{box-shadow:0 8px 25px rgba(37,211,102,.35)}50%{box-shadow:0 8px 40px rgba(37,211,102,.6)}}
+
+/* ─── CART PANEL ─── */
+.cart-veil{position:fixed;inset:0;background:rgba(0,0,0,.5);backdrop-filter:blur(4px);z-index:8500;opacity:0;pointer-events:none;transition:opacity .4s}
+.cart-veil.open{opacity:1;pointer-events:all}
+.cart-panel{position:fixed;left:0;top:0;bottom:0;width:390px;background:var(--white);z-index:8600;transform:translateX(-100%);transition:transform .5s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;border-right:1px solid var(--border)}
+.cart-panel.open{transform:translateX(0)}
+.cp-head{padding:1.6rem 1.8rem;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+.cp-title{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--dark)}
+.cp-close{background:none;border:1px solid var(--border);width:32px;height:32px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--text-light);transition:all .3s}
+.cp-close:hover{border-color:var(--dark);color:var(--dark)}
+.cp-body{flex:1;overflow-y:auto;padding:1.3rem 1.8rem}
+.cp-empty{text-align:center;padding:4rem 1rem;color:var(--text-light)}
+.cp-empty-icon{font-size:2.3rem;margin-bottom:.8rem}
+.cp-item{display:flex;gap:.9rem;padding:.9rem 0;border-bottom:1px solid var(--border)}
+.cp-thumb{width:62px;height:62px;flex-shrink:0;border:1px solid var(--border);overflow:hidden}
+.cp-info{flex:1}
+.cp-iname{font-family:'Cormorant Garamond',serif;font-size:.95rem;color:var(--dark);margin-bottom:.2rem}
+.cp-icat{font-size:.65rem;color:var(--gold);letter-spacing:1px}
+.cp-iprice{font-size:.85rem;color:var(--text-light);margin-top:.25rem}
+.cp-del{background:none;border:none;color:var(--text-light);cursor:pointer;font-size:1rem;align-self:flex-start;transition:color .3s}
+.cp-del:hover{color:#e74c3c}
+.cp-foot{padding:1.3rem 1.8rem;border-top:1px solid var(--border)}
+.cp-total{display:flex;justify-content:space-between;font-family:'Cormorant Garamond',serif;font-size:1.05rem;margin-bottom:1rem}
+.cp-total span:last-child{color:var(--gold);font-weight:600}
+.cp-checkout{width:100%;padding:.95rem;background:var(--dark);color:var(--white);border:none;font-family:'Almarai',sans-serif;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .3s}
+.cp-checkout:hover{background:var(--gold)}
+
+/* ─── TOAST ─── */
+.toast{position:fixed;bottom:6rem;left:50%;transform:translateX(-50%) translateY(20px);background:var(--dark);color:var(--white);padding:.85rem 2rem;font-size:.82rem;border-bottom:2px solid var(--gold);opacity:0;transition:all .4s;z-index:9999;white-space:nowrap}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(35px);transition:all .8s cubic-bezier(.25,.46,.45,.94)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.rd1{transition-delay:.1s}.rd2{transition-delay:.2s}.rd3{transition-delay:.3s}.rd4{transition-delay:.4s}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:1100px){.prods-grid{grid-template-columns:repeat(3,1fr)}.ft-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){
+  nav{padding:1rem 2rem}nav.scrolled{padding:.8rem 2rem}
+  .nav-center{display:none}.sec{padding:4.5rem 2rem}.sec-sm{padding:3.5rem 2rem}
+  .hero-content{padding:0 2rem}.hero-panel{display:none}.hero-strip{display:none}
+  .cats-grid{grid-template-columns:1fr;grid-template-rows:auto}.cat-c:first-child{grid-row:span 1}
+  .cat-inner{min-height:230px}.prods-grid{grid-template-columns:repeat(2,1fr)}
+  .calc-layout,.ar-layout,.samples-layout,.quote-layout,.why-layout,.contact-layout{grid-template-columns:1fr}
+  .why-right{height:300px;margin-top:2.5rem}.why-stat{left:0}
+  .process-track{grid-template-columns:1fr 1fr}.ps{border-left:none;border-top:1px solid var(--border)}.ps:first-child,.ps:nth-child(2){border-top:none}
+  .testi-grid{grid-template-columns:1fr}.gal-masonry{display:flex;flex-direction:column}
+  .gal-item{height:220px}.ft-grid{grid-template-columns:1fr;gap:2rem}
+  .ft-bottom{flex-direction:column;gap:.8rem;text-align:center}
+  .cta-strip{flex-direction:column}.cart-panel{width:100%}
+  .samples-grid-vis{grid-template-columns:repeat(4,1fr)}.ar-phone-wrap{display:none}
+  .ar-float-badge{display:none}.form-row{grid-template-columns:1fr}
+}
+@media(max-width:600px){.prods-grid{grid-template-columns:1fr}.hero-actions{flex-direction:column}.cta-btns{flex-direction:column}.why-grid{grid-template-columns:1fr}}
+
+/* ─── TOP BAR ─── */
+.top-bar{
+  background:var(--dark);
+  border-bottom:1px solid rgba(201,169,110,.15);
+  padding:.55rem 4rem;
+  position:fixed;top:0;width:100%;z-index:9100;
+  transition:transform .4s;
+}
+.top-bar.hidden{transform:translateY(-100%)}
+.top-bar-inner{
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.top-bar-right{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.tb-item{
+  display:flex;align-items:center;gap:.35rem;
+  font-size:.72rem;color:rgba(255,255,255,.55);
+  text-decoration:none;transition:color .3s;white-space:nowrap;
+  font-weight:500;
+}
+.tb-item:hover{color:var(--gold)}
+.tb-icon{font-size:.8rem}
+.top-bar-left{display:flex;align-items:center;gap:1.2rem}
+.tb-hours{font-size:.68rem;color:rgba(255,255,255,.35);white-space:nowrap;font-weight:500}
+.tb-socials{display:flex;align-items:center;gap:.5rem}
+.tb-soc{
+  width:26px;height:26px;
+  border:1px solid rgba(255,255,255,.12);
+  display:flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,.45);font-size:.7rem;
+  text-decoration:none;transition:all .3s;border-radius:3px;
+}
+.tb-soc:hover{border-color:var(--gold);color:var(--gold)}
+.tb-soc-wa:hover{border-color:#25D366 !important;color:#25D366 !important}
+.tb-soc-ig:hover{border-color:#E1306C !important;color:#E1306C !important}
+.tb-soc-snap:hover{border-color:#FFFC00 !important;color:#FFFC00 !important}
+.tb-soc svg{display:block}
+
+/* Offset hero for topbar + navbar */
+.hero{padding-top:0}
+@media(max-width:900px){
+  .top-bar{padding:.5rem 1.5rem}
+  .tb-addr,.tb-hours{display:none}
+  .top-bar-right{gap:.8rem}
+}
+@media(max-width:600px){
+  .top-bar-right .tb-item:not(:first-child){display:none}
+}
+.cursor{width:8px;height:8px;background:var(--gold);border-radius:50%;position:fixed;top:0;left:0;pointer-events:none;z-index:99999;mix-blend-mode:multiply}
+.cursor-ring{width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;position:fixed;top:0;left:0;pointer-events:none;z-index:99998;transition:all .3s ease;opacity:.6}
+@media(hover:none){.cursor,.cursor-ring{display:none !important}}
+
+/* ─── HERO TRUST BADGES ─── */
+.hero-trust{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem;opacity:0;animation:fadeUp 1s .65s forwards}
+.htrust-item{font-size:.78rem;color:rgba(255,255,255,.9);font-weight:600;letter-spacing:.3px}
+.htrust-sep{color:var(--gold);opacity:.7;font-size:.7rem}
+
+/* ─── HERO BUTTON BIGGER ─── */
+.btn-hero-lg{padding:1.15rem 3rem !important;font-size:1rem !important;letter-spacing:.5px;box-shadow:0 0 0 0 rgba(201,169,110,.5);animation:btnPulse 3s 2s ease infinite}
+@keyframes btnPulse{0%,100%{box-shadow:0 0 0 0 rgba(201,169,110,.4)}70%{box-shadow:0 0 0 14px rgba(201,169,110,0)}}
+
+/* ─── CALC WHATSAPP BUTTON ─── */
+.calc-wa-btn{width:100%;margin-top:1rem;padding:.9rem;background:#25D366;color:var(--white);border:none;font-family:'Almarai',sans-serif;font-size:.85rem;font-weight:700;cursor:pointer;transition:all .3s;letter-spacing:.3px;display:flex;align-items:center;justify-content:center;gap:.5rem}
+.calc-wa-btn:hover{background:#1ebe5d;transform:translateY(-2px);box-shadow:0 6px 20px rgba(37,211,102,.35)}
+
+/* ─── AR NOTE BADGE ─── */
+.ar-coming-note{margin-top:1.2rem;padding:.9rem 1.2rem;background:rgba(52,152,219,.08);border:1px solid rgba(52,152,219,.2);border-right:3px solid var(--blue);font-size:.78rem;color:rgba(255,255,255,.55);line-height:1.7}
+.ar-coming-note strong{color:var(--gold2);display:block;margin-bottom:.2rem;font-size:.8rem}
+
+/* ─── SOCIAL ICON COLORS ─── */
+.soc-wa:hover{border-color:#25D366 !important;color:#25D366 !important}
+.soc-ig:hover{border-color:#E1306C !important;color:#E1306C !important}
+.soc svg{display:block}
+
+/* ─── LOGO MARK LARGER ─── */
+nav.scrolled .logo-mark{background:var(--gold);color:var(--white);font-size:1.8rem}
+
+/* ─── SPECIAL OFFERS SECTION ─── */
+.offers-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.offer-card{position:relative;overflow:hidden;border:1px solid var(--border);background:var(--white);transition:all .4s;cursor:pointer}
+.offer-card:hover{border-color:var(--gold);transform:translateY(-5px);box-shadow:0 15px 40px rgba(0,0,0,.1)}
+.offer-img{height:180px;overflow:hidden;position:relative}
+.offer-img-bg{width:100%;height:100%;transition:transform .6s}
+.offer-card:hover .offer-img-bg{transform:scale(1.08)}
+.offer-ribbon{position:absolute;top:14px;right:-28px;background:var(--gold);color:var(--dark);font-size:.6rem;font-weight:700;letter-spacing:1.5px;padding:.3rem 2.5rem;transform:rotate(45deg);z-index:2}
+.offer-info{padding:1.4rem}
+.offer-cat{font-size:.62rem;letter-spacing:2.5px;color:var(--gold);margin-bottom:.4rem}
+.offer-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--dark);margin-bottom:.5rem}
+.offer-desc{font-size:.78rem;color:var(--text-light);line-height:1.7;margin-bottom:1rem;font-weight:500}
+.offer-footer{display:flex;justify-content:space-between;align-items:center;padding-top:.9rem;border-top:1px solid var(--border)}
+.offer-old-price{font-size:.8rem;color:var(--text-light);text-decoration:line-through}
+.offer-new-price{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--gold);font-weight:700}
+.offer-save{font-size:.65rem;background:rgba(46,204,113,.12);color:#27ae60;border:1px solid rgba(46,204,113,.3);padding:.2rem .6rem;font-weight:700}
+@media(max-width:900px){.offers-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.offers-grid{grid-template-columns:1fr}.htrust-item{font-size:.7rem}}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ═══ TOP BAR ═══ -->
+<div class="top-bar" id="topBar">
+  <div class="top-bar-inner">
+    <div class="top-bar-right">
+      <a href="tel:+966500000000" class="tb-item">
+        <span class="tb-icon">📞</span>
+        <span>+966 5X XXX XXXX</span>
+      </a>
+      <a href="mailto:info@masdar-marble.sa" class="tb-item">
+        <span class="tb-icon">✉️</span>
+        <span>info@masdar-marble.sa</span>
+      </a>
+      <span class="tb-item tb-addr">
+        <span class="tb-icon">📍</span>
+        <span>جدة · طريق المدينة · مركز مدينة البناء</span>
+      </span>
+    </div>
+    <div class="top-bar-left">
+      <span class="tb-hours">السبت – الخميس: 8ص – 9م</span>
+      <div class="tb-socials">
+        <a href="https://wa.me/966500000000" target="_blank" class="tb-soc tb-soc-wa" title="واتساب">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+        <a href="https://instagram.com/masdar.marble" target="_blank" class="tb-soc tb-soc-ig" title="إنستغرام">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://twitter.com/masdar_marble" target="_blank" class="tb-soc" title="X / تويتر">𝕏</a>
+        <a href="https://snapchat.com/add/masdarmarble" target="_blank" class="tb-soc tb-soc-snap" title="سناب شات">👻</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav id="navbar">
+  <a href="#" class="logo">
+    <div class="logo-mark">م</div>
+    <div>
+      <span class="logo-name">مصدر الرخام والأحجار</span>
+      <div class="logo-tagline">MASDAR AL-RAKHAAM — JEDDAH</div>
+    </div>
+  </a>
+  <ul class="nav-center">
+    <li><a href="#categories">المنتجات</a></li>
+    <li><a href="#products">المتجر</a></li>
+    <li><a href="#calculator">الحاسبة</a></li>
+    <li><a href="#ar-section">AR معاينة</a></li>
+    <li><a href="#samples">عينات</a></li>
+    <li><a href="#gallery">أعمالنا</a></li>
+    <li><a href="#quote">عروض الأسعار</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="#quote" class="nav-btn-ghost">عرض سعر</a>
+    <a href="#contact" class="nav-btn">تواصل معنا</a>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="home">
+  <!-- HERO SLIDER بصور المشاريع الحقيقية -->
+  <div class="hero-slider" id="heroSlider">
+    <div class="hslide active" style="background-image:url('/mnt/user-data/uploads/473117164_1799770887541379_8907598547697613397_n.jpg')"></div>
+    <div class="hslide" style="background-image:url('/mnt/user-data/uploads/473045195_1799770847541383_1356885376550830972_n.jpg')"></div>
+    <div class="hslide" style="background-image:url('/mnt/user-data/uploads/473279740_1799770694208065_6042054703517432098_n.jpg')"></div>
+    <div class="hslide" style="background-image:url('/mnt/user-data/uploads/473600614_1799770884208046_1202027553519313849_n.jpg')"></div>
+    <div class="hslide" style="background-image:url('/mnt/user-data/uploads/473038500_1799770910874710_7475267860950743856_n.jpg')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hslider-dots" id="hsliderDots">
+    <span class="hdot active" onclick="goSlide(0)"></span>
+    <span class="hdot" onclick="goSlide(1)"></span>
+    <span class="hdot" onclick="goSlide(2)"></span>
+    <span class="hdot" onclick="goSlide(3)"></span>
+    <span class="hdot" onclick="goSlide(4)"></span>
+  </div>
+  <button class="harrow harrow-r" onclick="shiftSlide(1)">&#8250;</button>
+  <button class="harrow harrow-l" onclick="shiftSlide(-1)">&#8249;</button>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="ey-line"></span>
+      <span class="ey-text">رخام · سيراميك · ترجيت · مغاسل · أحجار</span>
+      <span class="ey-line"></span>
+    </div>
+    <h1>حين يلمس<br><em>الحجر</em><br><strong>روح المكان</strong></h1>
+    <p class="hero-desc">جودة استثنائية في كل قطعة. من الاختيار إلى التركيب — نحن معك في كل خطوة.</p>
+    <!-- Trust Badges -->
+    <div class="hero-trust">
+      <span class="htrust-item">✅ ضمان 10 سنوات</span>
+      <span class="htrust-sep">·</span>
+      <span class="htrust-item">🚚 تركيب مجاني بجدة</span>
+      <span class="htrust-sep">·</span>
+      <span class="htrust-item">🎁 عينات مجانية</span>
+    </div>
+    <div class="hero-address">📍 جدة · طريق المدينة · مركز مدينة البناء</div>
+    <div class="hero-actions">
+      <a href="#products" class="btn-gold btn-hero-lg">تصفح المتجر ←</a>
+      <a href="#calculator" class="btn-outline-w">احسب مشروعك</a>
+    </div>
+  </div>
+  <div class="hero-strip">
+    <div class="strip-item"><div class="strip-icon">🏆</div><div><div class="strip-lbl">خبرة معتمدة</div><div class="strip-val">+20 سنة</div></div></div>
+    <div class="strip-item"><div class="strip-icon">📐</div><div><div class="strip-lbl">تصنيع دقيق</div><div class="strip-val">مغاسل بمقاساتك</div></div></div>
+    <div class="strip-item"><div class="strip-icon">📦</div><div><div class="strip-lbl">عينات مجانية</div><div class="strip-val">قبل الطلب الكبير</div></div></div>
+    <div class="strip-item"><div class="strip-icon">💬</div><div><div class="strip-lbl">استشارة</div><div class="strip-val">مجانية وفورية</div></div></div>
+    <div class="strip-item"><div class="strip-icon">📱</div><div><div class="strip-lbl">معاينة AR</div><div class="strip-val">في مساحتك</div></div></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <div class="mq-item"><span class="mq-dot">◆</span>رخام كالاكاتا إيطالي</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>سيراميك بورسلان</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>ترجيت مريم</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>مغاسل رخام مخصصة</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>حجر بازلت طبيعي</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>رخام إمبيراتور</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>نيغريتو أسود</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>رخام خشبي وودسيجن</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>جرانيت أبيض</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>رخام كالاكاتا إيطالي</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>سيراميك بورسلان</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>ترجيت مريم</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>مغاسل رخام مخصصة</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>حجر بازلت طبيعي</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>رخام إمبيراتور</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>نيغريتو أسود</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>رخام خشبي وودسيجن</div>
+    <div class="mq-item"><span class="mq-dot">◆</span>جرانيت أبيض</div>
+  </div>
+</div>
+
+<!-- ═══ CATEGORIES ═══ -->
+<section class="sec" id="categories">
+  <div class="reveal">
+    <div class="label"><span class="lbl-line"></span><span class="lbl-txt">تصنيفاتنا</span></div>
+    <h2 class="heading">كل ما يحتاجه<br>بيتك <em>من حجر</em></h2>
+  </div>
+  <div class="cats-grid">
+    <div class="cat-c reveal rd1" onclick="filterProducts('رخام')">
+      <div class="cat-inner mat-cala"><div class="cat-ov"></div><div class="cat-con"><div class="cat-num">01 — رخام</div><div class="cat-name">رخام طبيعي<br>فاخر</div><div class="cat-tag">كالاكاتا، نيغريتو، إمبيراتور، بيج — من أفضل مصادر العالم</div><div class="cat-arr">استكشف المجموعة ←</div></div></div>
+    </div>
+    <div class="cat-c reveal rd2" onclick="filterProducts('سيراميك')">
+      <div class="cat-inner mat-nero"><div class="cat-ov"></div><div class="cat-con"><div class="cat-num">02 — سيراميك</div><div class="cat-name">سيراميك<br>وبورسلان</div><div class="cat-tag">تصاميم عصرية وكلاسيكية لكل مساحة</div><div class="cat-arr">استكشف ←</div></div></div>
+    </div>
+    <div class="cat-c reveal rd3" onclick="filterProducts('ترجيت')">
+      <div class="cat-inner mat-trav"><div class="cat-ov"></div><div class="cat-con"><div class="cat-num">03 — ترجيت</div><div class="cat-name">ترجيت<br>كلاسيكي</div><div class="cat-tag">ترجيت مريم والذهبي للمشاريع الراقية</div><div class="cat-arr">استكشف ←</div></div></div>
+    </div>
+    <div class="cat-c reveal rd2" onclick="filterProducts('مغاسل')">
+      <div class="cat-inner mat-sink"><div class="cat-ov"></div><div class="cat-con"><div class="cat-num">04 — مغاسل</div><div class="cat-name">مغاسل رخام<br>مخصصة</div><div class="cat-tag">تصنيع بمقاساتك وتصميمك</div><div class="cat-arr">استكشف ←</div></div></div>
+    </div>
+    <div class="cat-c reveal rd3" onclick="filterProducts('حجر')">
+      <div class="cat-inner mat-stone"><div class="cat-ov"></div><div class="cat-con"><div class="cat-num">05 — حجر</div><div class="cat-name">حجر<br>طبيعي</div><div class="cat-tag">بازلت وأحجار طبيعية للواجهات والديكور</div><div class="cat-arr">استكشف ←</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRODUCTS ═══ -->
+<section class="sec" id="products" style="background:var(--cream)">
+  <div class="prod-header">
+    <div class="reveal">
+      <div class="label"><span class="lbl-line"></span><span class="lbl-txt">متجرنا</span></div>
+      <h2 class="heading">منتجاتنا <em>المختارة</em></h2>
+    </div>
+    <div class="search-wrap reveal">
+      <input class="search-input" type="text" placeholder="ابحث عن منتج..." id="searchInput" oninput="searchProducts(this.value)">
+      <span class="search-icon">🔍</span>
+    </div>
+  </div>
+  <div class="filter-bar reveal" style="margin-bottom:1rem">
+    <button class="pill active" onclick="filterProducts('الكل',this)">الكل</button>
+    <button class="pill" onclick="filterProducts('رخام',this)">رخام</button>
+    <button class="pill" onclick="filterProducts('سيراميك',this)">سيراميك</button>
+    <button class="pill" onclick="filterProducts('ترجيت',this)">ترجيت</button>
+    <button class="pill" onclick="filterProducts('مغاسل',this)">مغاسل</button>
+    <button class="pill" onclick="filterProducts('حجر',this)">حجر</button>
+  </div>
+  <div class="adv-filters reveal">
+    <span class="adv-lbl">فلتر متقدم:</span>
+    <select class="adv-sel" onchange="applyFilters()">
+      <option value="">اللون — الكل</option>
+      <option value="أبيض">أبيض</option>
+      <option value="أسود">أسود</option>
+      <option value="بيج">بيج / عاجي</option>
+      <option value="بني">بني / داكن</option>
+      <option value="رمادي">رمادي</option>
+    </select>
+    <select class="adv-sel" onchange="applyFilters()">
+      <option value="">المنشأ — الكل</option>
+      <option value="إيطاليا">إيطاليا</option>
+      <option value="تركيا">تركيا</option>
+      <option value="إسبانيا">إسبانيا</option>
+      <option value="البرازيل">البرازيل</option>
+      <option value="المملكة">المملكة</option>
+    </select>
+    <select class="adv-sel" onchange="applyFilters()">
+      <option value="">الاستخدام — الكل</option>
+      <option value="داخلي">داخلي</option>
+      <option value="خارجي">خارجي</option>
+      <option value="أرضيات">أرضيات</option>
+      <option value="جدران">جدران</option>
+      <option value="مطابخ">مطابخ</option>
+      <option value="حمامات">حمامات</option>
+    </select>
+  </div>
+  <div class="prods-grid" id="productsGrid"></div>
+</section>
+
+<!-- ═══ CALCULATOR ═══ -->
+<section class="sec" id="calculator">
+  <div class="calc-layout">
+    <div class="calc-intro reveal">
+      <div class="label"><span class="lbl-line" style="background:rgba(184,150,62,.6)"></span><span class="lbl-txt">حاسبة المشروع</span></div>
+      <h2 class="heading">احسب مشروعك<br><em>بدقة</em> قبل الشراء</h2>
+      <p class="subtext">أداة احترافية تساعدك على تحديد الكميات المطلوبة وتقدير التكلفة الإجمالية بدقة عالية.</p>
+      <div class="calc-features">
+        <div class="calc-feat-item">
+          <div class="cfi-icon">📐</div>
+          <div class="cfi-text"><h5>حساب الكميات الدقيقة</h5><p>أدخل أبعاد المساحة واحصل على الكميات المطلوبة مع هامش هدر الاحترافي</p></div>
+        </div>
+        <div class="calc-feat-item">
+          <div class="cfi-icon">💰</div>
+          <div class="cfi-text"><h5>تقدير التكلفة الإجمالية</h5><p>سعر المادة + تكلفة التركيب + الهدر المعياري = تقدير دقيق لميزانيتك</p></div>
+        </div>
+        <div class="calc-feat-item">
+          <div class="cfi-icon">🔄</div>
+          <div class="cfi-text"><h5>مقارنة أنواع متعددة</h5><p>قارن بين أنواع مختلفة من الرخام لاختيار الأنسب لميزانيتك</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="calc-widget reveal rd2">
+      <div class="calc-title">🧮 حاسبة المساحة والتكلفة</div>
+      <div class="calc-sub">أدخل أبعاد مساحتك للحصول على تقدير فوري</div>
+      <div class="calc-tabs">
+        <button class="ctab active" onclick="switchTab('floor')">أرضيات</button>
+        <button class="ctab" onclick="switchTab('wall')">جدران</button>
+        <button class="ctab" onclick="switchTab('counter')">كاونتر / واجهة</button>
+      </div>
+
+      <div class="ctab-content active" id="tab-floor">
+        <div class="calc-grid">
+          <div class="cg"><label>الطول (متر)</label><input type="number" id="floor-l" placeholder="مثال: 6" step=".1"></div>
+          <div class="cg"><label>العرض (متر)</label><input type="number" id="floor-w" placeholder="مثال: 4" step=".1"></div>
+        </div>
+        <div class="cg"><label>نوع المادة</label>
+          <select id="floor-mat">
+            <option value="480">رخام بيج — 480 ر.س/م²</option>
+            <option value="620">رخام أبيض سويدي — 620 ر.س/م²</option>
+            <option value="720">رخام وودسيجن — 720 ر.س/م²</option>
+            <option value="850">كالاكاتا إيطالي — 850 ر.س/م²</option>
+            <option value="950">نيغريتو أسود — 950 ر.س/م²</option>
+            <option value="280">سيراميك بورسلان — 280 ر.س/م²</option>
+            <option value="890">ترجيت مريم — 890 ر.س/م²</option>
+          </select>
+        </div>
+        <div class="cg"><label>هل تريد تضمين التركيب؟</label>
+          <select id="floor-install">
+            <option value="0">لا</option>
+            <option value="80">نعم — 80 ر.س/م²</option>
+          </select>
+        </div>
+        <button class="calc-btn" onclick="calcFloor()">احسب الآن ←</button>
+        <div class="calc-result" id="floor-result"></div>
+      </div>
+
+      <div class="ctab-content" id="tab-wall">
+        <div class="calc-grid">
+          <div class="cg"><label>العرض (متر)</label><input type="number" id="wall-w" placeholder="مثال: 5" step=".1"></div>
+          <div class="cg"><label>الارتفاع (متر)</label><input type="number" id="wall-h" placeholder="مثال: 3" step=".1"></div>
+        </div>
+        <div class="cg"><label>عدد الجدران</label><input type="number" id="wall-num" placeholder="1" value="1"></div>
+        <div class="cg"><label>نوع المادة</label>
+          <select id="wall-mat">
+            <option value="480">رخام بيج — 480 ر.س/م²</option>
+            <option value="620">رخام أبيض سويدي — 620 ر.س/م²</option>
+            <option value="850">كالاكاتا إيطالي — 850 ر.س/م²</option>
+            <option value="280">سيراميك بورسلان — 280 ر.س/م²</option>
+            <option value="350">حجر طبيعي — 350 ر.س/م²</option>
+          </select>
+        </div>
+        <button class="calc-btn" onclick="calcWall()">احسب الآن ←</button>
+        <div class="calc-result" id="wall-result"></div>
+      </div>
+
+      <div class="ctab-content" id="tab-counter">
+        <div class="calc-grid">
+          <div class="cg"><label>الطول (متر)</label><input type="number" id="ctr-l" placeholder="مثال: 3" step=".1"></div>
+          <div class="cg"><label>العمق (سم)</label><input type="number" id="ctr-d" placeholder="مثال: 60" value="60"></div>
+        </div>
+        <div class="cg"><label>نوع الرخام</label>
+          <select id="ctr-mat">
+            <option value="1200">كالاكاتا إيطالي — 1200 ر.س/م.ط</option>
+            <option value="900">رخام أبيض سويدي — 900 ر.س/م.ط</option>
+            <option value="1500">نيغريتو أسود — 1500 ر.س/م.ط</option>
+            <option value="1800">ترجيت ذهبي — 1800 ر.س/م.ط</option>
+          </select>
+        </div>
+        <div class="cg"><label>هل تريد مغسلة مدمجة؟</label>
+          <select id="ctr-sink"><option value="0">لا</option><option value="1500">نعم — +1500 ر.س</option></select>
+        </div>
+        <button class="calc-btn" onclick="calcCounter()">احسب الآن ←</button>
+        <div class="calc-result" id="ctr-result"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ AR PREVIEW ═══ -->
+<section class="sec" id="ar-section" style="background:var(--cream2)">
+  <div class="ar-layout">
+    <div class="ar-phone-wrap reveal">
+      <div class="ar-phone-glow"></div>
+      <div class="ar-phone">
+        <div class="ar-screen" id="arScreen">
+          <div class="ar-overlay-ui">
+            <div class="ar-top-bar">
+              <div class="ar-badge">AR LIVE</div>
+              <div style="display:flex;gap:4px">
+                <div class="ar-corner tl"></div>
+                <div class="ar-corner tr"></div>
+              </div>
+            </div>
+            <div class="ar-corners" style="margin-top:auto">
+              <div class="ar-corner bl"></div>
+              <div class="ar-corner br"></div>
+            </div>
+            <div class="ar-bottom">
+              <div class="ar-swatch-btn sel" onclick="switchAR(this,'linear-gradient(135deg,#F0EDE8,#D8D0C0)')"></div>
+              <div class="ar-swatch-btn" onclick="switchAR(this,'linear-gradient(135deg,#1A1818,#252222)')"></div>
+              <div class="ar-swatch-btn" onclick="switchAR(this,'linear-gradient(135deg,#C8A870,#B89860)')"></div>
+              <div class="ar-swatch-btn" onclick="switchAR(this,'linear-gradient(135deg,#4A3020,#5A3C28)')"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="ar-float-badge">
+        <div class="num">4K</div>
+        <div class="txt">معاينة فائقة الدقة</div>
+      </div>
+    </div>
+
+    <div class="ar-content reveal rd2">
+      <div class="label"><span class="lbl-line"></span><span class="lbl-txt">الواقع المعزز</span></div>
+      <h2 class="heading">شاهد الرخام<br><em>في مساحتك</em><br>قبل الشراء</h2>
+      <p class="subtext" style="margin-top:1.2rem">بتقنية الواقع المعزز، يمكنك معاينة أي نوع من الرخام أو السيراميك في غرفتك الحقيقية قبل اتخاذ قرار الشراء.</p>
+      <div class="ar-steps">
+        <div class="ar-step">
+          <div class="ar-step-num">١</div>
+          <div><h5>اختر المنتج</h5><p>تصفح كتالوجنا واختر نوع الرخام الذي يستهويك</p></div>
+        </div>
+        <div class="ar-step">
+          <div class="ar-step-num">٢</div>
+          <div><h5>افتح كاميرتك</h5><p>وجّه الكاميرا نحو الأرضية أو الجدار في مساحتك</p></div>
+        </div>
+        <div class="ar-step">
+          <div class="ar-step-num">٣</div>
+          <div><h5>شاهد النتيجة</h5><p>سترى الرخام مطبقاً على مساحتك بشكل واقعي مذهل</p></div>
+        </div>
+        <div class="ar-step">
+          <div class="ar-step-num">٤</div>
+          <div><h5>اطلب أو غيّر</h5><p>إذا أعجبك، أضفه للسلة مباشرة. إذا لا، جرب نوعاً آخر!</p></div>
+        </div>
+      </div>
+      <button class="ar-cta-btn" onclick="showToastMsg('🚀 جارٍ تفعيل الواقع المعزز... افتح التطبيق على هاتفك!')">
+        📱 جرّب AR الآن مجاناً
+      </button>
+      <div class="ar-coming-note">
+        <strong>🔧 تقنية AR الكاملة قريباً</strong>
+        سيتم تفعيل الـ AR الكامل قريباً عبر تطبيق <strong>Wizart</strong> أو <strong>8th Wall</strong> — ستتمكن من رؤية الرخام على أرضية وجدران غرفتك الحقيقية مباشرة من كاميرا هاتفك.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SAMPLES ═══ -->
+<section class="sec" id="samples">
+  <div class="samples-layout">
+    <div class="samples-visual reveal">
+      <div class="label"><span class="lbl-line"></span><span class="lbl-txt">عينات مجانية</span></div>
+      <h2 class="heading">جرّب قبل أن<br><em>تقرر</em></h2>
+      <p class="subtext" style="margin-top:1rem;margin-bottom:2rem">اختر حتى 3 عينات من رخامنا وسنوصلها إليك مجاناً لتتحقق من اللون والملمس والجودة قبل الطلب الكبير.</p>
+      <div class="samples-grid-vis" id="samplesGrid">
+        <div class="samp-tile sw-cala" onclick="selectSample(this,'كالاكاتا إيطالي')"><div class="vein-w"></div><div class="samp-tile-lbl">كالاكاتا</div></div>
+        <div class="samp-tile sw-nero" onclick="selectSample(this,'نيغريتو أسود')"><div class="vein-d"></div><div class="samp-tile-lbl">نيغريتو</div></div>
+        <div class="samp-tile sw-trav" onclick="selectSample(this,'ترجيت مريم')"><div class="samp-tile-lbl">ترجيت</div></div>
+        <div class="samp-tile sw-emp" onclick="selectSample(this,'إمبيراتور بني')"><div class="vein-b"></div><div class="samp-tile-lbl">إمبيراتور</div></div>
+        <div class="samp-tile sw-onyx" onclick="selectSample(this,'أونيكس أبيض')"><div class="samp-tile-lbl">أونيكس</div></div>
+        <div class="samp-tile sw-bsl" onclick="selectSample(this,'بازلت أسود')"><div class="samp-tile-lbl">بازلت</div></div>
+        <div class="samp-tile sw-cgr" onclick="selectSample(this,'سيراميك رمادي')"><div class="samp-tile-lbl">سيراميك</div></div>
+        <div class="samp-tile sw-brec" onclick="selectSample(this,'بريشيا بيج')"><div class="samp-tile-lbl">بريشيا</div></div>
+        <div class="samp-tile sw-wh" onclick="selectSample(this,'رخام أبيض سويدي')"><div class="samp-tile-lbl">سويدي</div></div>
+        <div class="samp-tile sw-grn" onclick="selectSample(this,'رخام أخضر هندي')"><div class="samp-tile-lbl">هندي</div></div>
+        <div class="samp-tile sw-pink" onclick="selectSample(this,'رخام وردي')"><div class="samp-tile-lbl">وردي</div></div>
+        <div class="samp-tile sw-cgr" onclick="selectSample(this,'ترجيت ذهبي')"><div class="samp-tile-lbl">ذهبي</div></div>
+      </div>
+    </div>
+    <div class="samples-form reveal rd2">
+      <div class="sf-title">🎁 اطلب عيناتك المجانية</div>
+      <div class="sf-sub">اختر ما يعجبك من الشبكة على اليسار (حتى 3 عينات)</div>
+      <div class="sf-selected">
+        <div class="sf-selected-lbl">العينات المختارة</div>
+        <div class="sf-selected-items" id="selectedSamples">لم يتم اختيار عينات بعد...</div>
+      </div>
+      <div class="fg"><label>الاسم الكامل</label><input type="text" placeholder="اسمك الكريم"></div>
+      <div class="fg"><label>رقم الجوال</label><input type="tel" placeholder="05X XXX XXXX"></div>
+      <div class="fg"><label>المدينة</label>
+        <select>
+          <option>جدة</option><option>الرياض</option><option>مكة المكرمة</option>
+          <option>المدينة المنورة</option><option>الطائف</option><option>أخرى</option>
+        </select>
+      </div>
+      <div class="fg"><label>العنوان التفصيلي</label><input type="text" placeholder="الحي، الشارع"></div>
+      <div class="sf-note">📦 التوصيل مجاني لجدة والمناطق المجاورة · خلال 2-3 أيام عمل · لا يتجاوز 3 عينات</div>
+      <button class="sf-submit" onclick="submitSamples()">اطلب العينات مجاناً ←</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ عروض خاصة ═══ -->
+<section class="sec" id="offers" style="background:var(--cream2)">
+  <div class="reveal" style="text-align:center;max-width:560px;margin:0 auto">
+    <div class="label" style="justify-content:center"><span class="lbl-line"></span><span class="lbl-txt">عروض محدودة</span><span class="lbl-line"></span></div>
+    <h2 class="heading" style="text-align:center">عروض خاصة<br><em>هذا الشهر</em></h2>
+    <p class="subtext" style="text-align:center;margin:1rem auto 0">أسعار استثنائية على منتجات مختارة — العرض لفترة محدودة</p>
+  </div>
+  <div class="offers-grid">
+
+    <div class="offer-card reveal rd1">
+      <div class="offer-img">
+        <div class="offer-img-bg sw-cala" style="position:relative"><div class="vein-w"></div></div>
+        <div class="offer-ribbon">خصم 15%</div>
+      </div>
+      <div class="offer-info">
+        <div class="offer-cat">رخام · إيطالي</div>
+        <div class="offer-name">كالاكاتا إيطالي فاخر</div>
+        <div class="offer-desc">رخام كالاكاتا الأصيل من إيطاليا — مثالي للحمامات والمطابخ الفاخرة. السعر شامل التوصيل داخل جدة.</div>
+        <div class="offer-footer">
+          <div>
+            <div class="offer-old-price">1000 ر.س/م²</div>
+            <div class="offer-new-price">850 ر.س/م²</div>
+          </div>
+          <span class="offer-save">وفّر 150 ر.س</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="offer-card reveal rd2">
+      <div class="offer-img">
+        <div class="offer-img-bg" style="background:linear-gradient(135deg,#E8E2D8,#C8C0B0,#D8D0C0);position:relative">
+          <img src="/mnt/user-data/uploads/473246017_1799770650874736_3975964317159661571_n.jpg"
+               style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0" loading="lazy" alt="مغسلة رخام">
+        </div>
+        <div class="offer-ribbon">تركيب مجاني</div>
+      </div>
+      <div class="offer-info">
+        <div class="offer-cat">مغاسل · مخصص</div>
+        <div class="offer-name">مغسلة رخام مزدوجة</div>
+        <div class="offer-desc">مغسلة مزدوجة مخصصة بمقاساتك. تشمل العرض: التصنيع + التوصيل + التركيب الاحترافي مجاناً.</div>
+        <div class="offer-footer">
+          <div>
+            <div class="offer-old-price">4500 ر.س</div>
+            <div class="offer-new-price">3500 ر.س</div>
+          </div>
+          <span class="offer-save">وفّر 1000 ر.س</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="offer-card reveal rd3">
+      <div class="offer-img">
+        <div class="offer-img-bg sw-trav" style="position:relative"></div>
+        <div class="offer-ribbon">باقة مشروع</div>
+      </div>
+      <div class="offer-info">
+        <div class="offer-cat">ترجيت · كلاسيكي</div>
+        <div class="offer-name">ترجيت مريم — باقة 50م²</div>
+        <div class="offer-desc">باقة خاصة لمشاريع الأرضيات. اطلب 50م² فأكثر واحصل على خصم 20% شامل التوصيل والتركيب.</div>
+        <div class="offer-footer">
+          <div>
+            <div class="offer-old-price">890 ر.س/م²</div>
+            <div class="offer-new-price">712 ر.س/م²</div>
+          </div>
+          <span class="offer-save">خصم 20%</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div style="text-align:center;margin-top:2.5rem" class="reveal">
+    <a href="https://wa.me/966500000000?text=مرحباً، أريد الاستفادة من العروض الخاصة" target="_blank" class="btn-gold">احجز عرضك الآن عبر واتساب 💬</a>
+  </div>
+</section>
+
+<!-- ═══ GALLERY محسّن ═══ -->
+<section class="sec" id="gallery">
+  <div class="gal-header">
+    <div class="reveal">
+      <div class="label"><span class="lbl-line"></span><span class="lbl-txt">معرض أعمالنا</span></div>
+      <h2 class="heading">مشاريع<br><em>نفخر بها</em></h2>
+    </div>
+    <div class="gal-filter-row reveal">
+      <button class="gpill active" onclick="filterGallery('الكل',this)">الكل</button>
+      <button class="gpill" onclick="filterGallery('حمامات',this)">حمامات</button>
+      <button class="gpill" onclick="filterGallery('مغاسل',this)">مغاسل</button>
+      <button class="gpill" onclick="filterGallery('مطابخ',this)">مطابخ</button>
+      <button class="gpill" onclick="filterGallery('ديكور',this)">ديكور</button>
+    </div>
+  </div>
+
+  <!-- Masonry Grid -->
+  <div class="gal-masonry reveal" id="galleryGrid">
+
+    <div class="gal-item" data-cat="حمامات">
+      <div class="gal-inner" style="background-image:url('/mnt/user-data/uploads/473117164_1799770887541379_8907598547697613397_n.jpg');background-size:cover;background-position:center"></div>
+      <div class="gal-ov">
+        <div class="gal-badge">حمامات</div>
+        <div class="gal-title">مغسلة مزدوجة كالاكاتا</div>
+        <div class="gal-sub">رخام كالاكاتا إيطالي · جدة 2024</div>
+        <div class="gal-details-btn" onclick="openProject(0)">تفاصيل المشروع ←</div>
+      </div>
+    </div>
+
+    <div class="gal-item" data-cat="ديكور">
+      <div class="gal-inner" style="background-image:url('/mnt/user-data/uploads/473045195_1799770847541383_1356885376550830972_n.jpg');background-size:cover;background-position:center"></div>
+      <div class="gal-ov">
+        <div class="gal-badge">ديكور</div>
+        <div class="gal-title">نافورة داخلية متدرجة</div>
+        <div class="gal-sub">حجر طبيعي بازلت · مجمع تجاري</div>
+        <div class="gal-details-btn" onclick="openProject(1)">تفاصيل المشروع ←</div>
+      </div>
+    </div>
+
+    <div class="gal-item" data-cat="حمامات">
+      <div class="gal-inner" style="background-image:url('/mnt/user-data/uploads/473279740_1799770694208065_6042054703517432098_n.jpg');background-size:cover;background-position:center"></div>
+      <div class="gal-ov">
+        <div class="gal-badge">حمامات</div>
+        <div class="gal-title">حمام وود ستايل فاخر</div>
+        <div class="gal-sub">رخام خشبي + خشب طبيعي · فيلا خاصة</div>
+        <div class="gal-details-btn" onclick="openProject(2)">تفاصيل المشروع ←</div>
+      </div>
+    </div>
+
+    <div class="gal-item" data-cat="مغاسل">
+      <div class="gal-inner" style="background-image:url('/mnt/user-data/uploads/473600614_1799770884208046_1202027553519313849_n.jpg');background-size:cover;background-position:center"></div>
+      <div class="gal-ov">
+        <div class="gal-badge">مغاسل</div>
+        <div class="gal-title">مغسلة إسلامية إمبيراتور</div>
+        <div class="gal-sub">رخام إمبيراتور بني · تصميم مخصص</div>
+        <div class="gal-details-btn" onclick="openProject(3)">تفاصيل المشروع ←</div>
+      </div>
+    </div>
+
+    <div class="gal-item" data-cat="مغاسل">
+      <div class="gal-inner" style="background-image:url('/mnt/user-data/uploads/473038500_1799770910874710_7475267860950743856_n.jpg');background-size:cover;background-position:center"></div>
+      <div class="gal-ov">
+        <div class="gal-badge">مغاسل</div>
+        <div class="gal-title">مغسلة رخام خشبي مودرن</div>
+        <div class="gal-sub">رخام وودسيجن + مرآة LED · جدة</div>
+        <div class="gal-details-btn" onclick="openProject(4)">تفاصيل المشروع ←</div>
+      </div>
+    </div>
+
+    <div class="gal-item" data-cat="مغاسل">
+      <div class="gal-inner" style="background-image:url('/mnt/user-data/uploads/473246017_1799770650874736_3975964317159661571_n.jpg');background-size:cover;background-position:center"></div>
+      <div class="gal-ov">
+        <div class="gal-badge">مغاسل</div>
+        <div class="gal-title">مغسلة مزدوجة أونيكس</div>
+        <div class="gal-sub">رخام أونيكس فاتح · تصميم راقٍ</div>
+        <div class="gal-details-btn" onclick="openProject(5)">تفاصيل المشروع ←</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Load More -->
+  <div style="text-align:center;margin-top:3rem">
+    <button class="btn-gold" onclick="showToastMsg('📸 سيتم إضافة المزيد من المشاريع قريباً!')">عرض المزيد من المشاريع</button>
+  </div>
+</section>
+
+<!-- ═══ PROJECT MODAL ═══ -->
+<div class="proj-modal-veil" id="projVeil" onclick="closeProject()"></div>
+<div class="proj-modal" id="projModal">
+  <button class="proj-close" onclick="closeProject()">✕</button>
+  <div class="proj-modal-inner" id="projModalInner"></div>
+</div>
+
+<!-- ═══ PRODUCT DETAIL MODAL ═══ -->
+<div class="prod-modal-veil" id="prodModalVeil" onclick="closeProdModal()"></div>
+<div class="prod-modal" id="prodModalEl">
+  <button class="pm-close" onclick="closeProdModal()">✕</button>
+  <div id="prodModalInner"></div>
+</div>
+
+<!-- ═══ WHY US ═══ -->
+<section class="sec" id="why">
+  <div class="why-layout">
+    <div class="why-left">
+      <div class="label reveal"><span class="lbl-line" style="background:rgba(184,150,62,.6)"></span><span class="lbl-txt">لماذا نحن</span></div>
+      <h2 class="heading reveal">الفرق يكمن<br>في <em>التفاصيل</em></h2>
+      <p class="subtext reveal">في مصدر الرخام والأحجار، نؤمن بأن كل مشروع هو تحفة فنية تستحق الأفضل.</p>
+      <div class="why-grid reveal">
+        <div class="wf"><div class="wf-icon">🏆</div><h4>جودة معتمدة</h4><p>أجود الخامات من مصادرها الأصيلة مع ضمان شامل</p></div>
+        <div class="wf"><div class="wf-icon">✂️</div><h4>تصنيع دقيق</h4><p>قطع وتشكيل بأحدث الآلات بدقة ميليمترية</p></div>
+        <div class="wf"><div class="wf-icon">🚚</div><h4>توصيل وتركيب</h4><p>فريق محترف للتوصيل والتركيب مع ضمان الأعمال</p></div>
+        <div class="wf"><div class="wf-icon">📦</div><h4>عينات مجانية</h4><p>تحقق من الجودة بنفسك قبل الطلب الكبير</p></div>
+        <div class="wf"><div class="wf-icon">📱</div><h4>معاينة AR</h4><p>شاهد الرخام في مساحتك قبل القرار</p></div>
+        <div class="wf"><div class="wf-icon">💬</div><h4>دعم 24/7</h4><p>فريق استشاري متاح دائماً عبر واتساب</p></div>
+      </div>
+    </div>
+    <div class="why-right reveal rd2">
+      <div class="wimg-main"><div class="wimg-fill wmb"></div></div>
+      <div class="wimg-accent"><div class="wimg-fill wmd"></div></div>
+      <div class="why-stat"><div class="why-stat-num">120+</div><div class="why-stat-lbl">مشروع منجز</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROCESS ═══ -->
+<section class="sec-sm" id="process" style="background:var(--cream2)">
+  <div style="text-align:center;max-width:560px;margin:0 auto" class="reveal">
+    <div class="label" style="justify-content:center"><span class="lbl-line"></span><span class="lbl-txt">كيف نعمل</span><span class="lbl-line"></span></div>
+    <h2 class="heading" style="text-align:center">من الفكرة<br>إلى <em>الإنجاز</em></h2>
+  </div>
+  <div class="process-track">
+    <div class="ps reveal"><div class="ps-num">1</div><div class="ps-icon">💬</div><h4>الاستشارة</h4><p>تواصل معنا أو زر معرضنا في طريق المدينة — استشارتك مجانية وفورية</p></div>
+    <div class="ps reveal rd1"><div class="ps-num">2</div><div class="ps-icon">🎨</div><h4>اختيار المواد</h4><p>تصفح تشكيلتنا الواسعة وجرّب العينات بين يديك</p></div>
+    <div class="ps reveal rd2"><div class="ps-num">3</div><div class="ps-icon">📐</div><h4>القياس والتصنيع</h4><p>يأتي فريقنا لأخذ القياسات ونبدأ التصنيع بأعلى المعايير</p></div>
+    <div class="ps reveal rd3"><div class="ps-num">4</div><div class="ps-icon">✅</div><h4>التسليم والتركيب</h4><p>نوصل ونركب احترافياً مع ضمان شامل</p></div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section class="sec" id="testi">
+  <div style="text-align:center;max-width:560px;margin:0 auto" class="reveal">
+    <div class="label" style="justify-content:center"><span class="lbl-line"></span><span class="lbl-txt">آراء عملائنا</span><span class="lbl-line"></span></div>
+    <h2 class="heading" style="text-align:center">ماذا يقولون<br><em>عن تجربتهم</em></h2>
+  </div>
+  <div class="testi-grid">
+    <div class="tc reveal"><div class="tc-stars">★★★★★</div><div class="tc-quote">"</div><div class="tc-text">خدمة ممتازة من البداية للنهاية. كالاكاتا في حمام الماستر جاء بالضبط كما تخيلناه.</div><div class="tc-auth"><div class="tc-av">م</div><div><div class="tc-name">م. محمد العنزي</div><div class="tc-role">مقاول عقاري · جدة</div></div></div></div>
+    <div class="tc reveal rd1"><div class="tc-stars">★★★★★</div><div class="tc-quote">"</div><div class="tc-text">مغاسل رخام بمقاس غير معياري بدقة مذهلة وفي الوقت المحدد. الجودة تفوق التوقعات.</div><div class="tc-auth"><div class="tc-av">س</div><div><div class="tc-name">أ. سارة الغامدي</div><div class="tc-role">مصممة داخلية</div></div></div></div>
+    <div class="tc reveal rd2"><div class="tc-stars">★★★★★</div><div class="tc-quote">"</div><div class="tc-text">أعمالنا معهم منذ 5 سنوات. يفهمون احتياجاتنا كمقاولين ويقدمون أسعاراً تنافسية.</div><div class="tc-auth"><div class="tc-av">خ</div><div><div class="tc-name">م. خالد الشمري</div><div class="tc-role">مقاول عمومي · جدة</div></div></div></div>
+  </div>
+</section>
+
+<!-- ═══ QUOTE / BNPL ═══ -->
+<section class="sec" id="quote" style="background:var(--cream2)">
+  <div class="quote-layout">
+    <div class="quote-info reveal">
+      <div class="label"><span class="lbl-line"></span><span class="lbl-txt">عروض الأسعار</span></div>
+      <h3>سعر مرن<br>يناسب مشروعك</h3>
+      <p>لا يقتصر الشراء على "أضف للسلة" — نقدم تسعيرة مخصصة لكل مشروع حسب المقاسات والتصاميم الخاصة.</p>
+      <div class="quote-plans">
+        <div class="qp">
+          <div class="qp-head"><div class="qp-name">تسعيرة مشروع كامل</div><div class="qp-badge">مشاريع كبيرة</div></div>
+          <div class="qp-desc">للمشاريع التجارية والسكنية — سعر خاص مع متابعة مخصصة</div>
+        </div>
+        <div class="qp">
+          <div class="qp-head"><div class="qp-name">الدفع على أقساط</div><div class="qp-badge">اشترِ الآن</div></div>
+          <div class="qp-desc">قسّم قيمة مشروعك على 3-12 شهراً بدون فوائد</div>
+        </div>
+        <div class="qp">
+          <div class="qp-head"><div class="qp-name">عرض خاص للمقاولين</div><div class="qp-badge">خصم الجملة</div></div>
+          <div class="qp-desc">أسعار مخصصة للمقاولين وشركات التطوير العقاري</div>
+        </div>
+      </div>
+      <div class="bnpl-badges">
+        <div class="bnpl-badge">🍎 Apple Pay</div>
+        <div class="bnpl-badge">🔵 مدى</div>
+        <div class="bnpl-badge">💳 Visa / MC</div>
+        <div class="bnpl-badge">📱 تمارا</div>
+        <div class="bnpl-badge">🟢 تابي</div>
+      </div>
+    </div>
+    <div class="quote-form reveal rd2">
+      <div class="qf-title">اطلب عرض سعر مخصص</div>
+      <div class="qf-sub">سيرد عليك فريقنا خلال ساعات</div>
+      <div class="form-row">
+        <div class="fg"><label>الاسم</label><input type="text" placeholder="اسمك الكريم"></div>
+        <div class="fg"><label>الجوال</label><input type="tel" placeholder="05X XXX XXXX"></div>
+      </div>
+      <div class="fg"><label>نوع المشروع</label>
+        <select>
+          <option>سكني — فيلا / شقة</option>
+          <option>تجاري — مجمع / مكاتب</option>
+          <option>فندقي</option>
+          <option>مساجد / مرافق عامة</option>
+          <option>مشروع مقاولات</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="fg"><label>المساحة التقريبية</label><input type="text" placeholder="مثال: 200 م²"></div>
+        <div class="fg"><label>الميزانية المتوقعة</label>
+          <select>
+            <option>أقل من 50,000 ر.س</option>
+            <option>50,000 - 150,000 ر.س</option>
+            <option>150,000 - 500,000 ر.س</option>
+            <option>أكثر من 500,000 ر.س</option>
+          </select>
+        </div>
+      </div>
+      <div class="fg"><label>وصف المشروع</label><textarea placeholder="اذكر نوع المكان، المنتجات المطلوبة، أي تفاصيل تساعدنا..."></textarea></div>
+      <div class="fg"><label>طريقة الدفع المفضلة</label>
+        <select>
+          <option>دفع كامل</option>
+          <option>تابي — أقساط بدون فوائد</option>
+          <option>تمارا — أقساط بدون فوائد</option>
+          <option>تقسيط مباشر مع الشركة</option>
+        </select>
+      </div>
+      <button class="qf-submit" onclick="submitQuote()">إرسال طلب العرض ←</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<div class="cta-strip">
+  <div style="position:relative;z-index:1">
+    <h2 class="heading">هل أنت مستعد<br><em>لبدء مشروعك؟</em></h2>
+    <p>📍 جدة · طريق المدينة · مركز مدينة البناء — استشارة مجانية اليوم</p>
+  </div>
+  <div class="cta-btns">
+    <a href="#quote" class="btn-gold">اطلب عرضاً الآن</a>
+    <a href="https://wa.me/966500000000" class="btn-outline-w" target="_blank">واتساب مباشر 💬</a>
+  </div>
+</div>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="sec" id="contact">
+  <div class="contact-layout">
+    <div class="reveal">
+      <div class="label"><span class="lbl-line"></span><span class="lbl-txt">تواصل معنا</span></div>
+      <h2 class="heading">نحن هنا<br><em>لخدمتك</em></h2>
+      <p class="subtext" style="margin-top:1.2rem">زورنا في معرضنا بجدة أو تواصل معنا عبر أي قناة تناسبك.</p>
+      <div class="ci-items" style="margin-top:1.8rem">
+        <div class="ci"><div class="ci-icon">📍</div><div><div class="ci-lbl">الموقع</div><div class="ci-val">جدة · طريق المدينة · مركز مدينة البناء</div></div></div>
+        <div class="ci"><div class="ci-icon">📱</div><div><div class="ci-lbl">الجوال</div><div class="ci-val">+966 5X XXX XXXX</div></div></div>
+        <div class="ci"><div class="ci-icon">💬</div><div><div class="ci-lbl">واتساب</div><div class="ci-val">متاح 24 ساعة / 7 أيام</div></div></div>
+        <div class="ci"><div class="ci-icon">📧</div><div><div class="ci-lbl">البريد الإلكتروني</div><div class="ci-val"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="620b0c040d220f03110603104f0f0310000e074c1103">[email&#160;protected]</a></div></div></div>
+        <div class="ci"><div class="ci-icon">🕐</div><div><div class="ci-lbl">أوقات العمل</div><div class="ci-val">السبت – الخميس: 8 صباحاً – 9 مساءً</div></div></div>
+      </div>
+    </div>
+    <div class="contact-form reveal rd2">
+      <div class="cf-title">راسلنا مباشرة</div>
+      <div class="cf-sub">سيرد عليك فريقنا خلال ساعات</div>
+      <div class="form-row">
+        <div class="fg"><label>الاسم</label><input type="text" placeholder="اسمك"></div>
+        <div class="fg"><label>الجوال</label><input type="tel" placeholder="05X XXX XXXX"></div>
+      </div>
+      <div class="fg"><label>الموضوع</label>
+        <select>
+          <option>استفسار عن منتج</option>
+          <option>طلب عرض سعر</option>
+          <option>خدمة تركيب</option>
+          <option>طلب عينات</option>
+          <option>شكوى أو اقتراح</option>
+        </select>
+      </div>
+      <div class="fg"><label>الرسالة</label><textarea placeholder="اكتب رسالتك هنا..."></textarea></div>
+      <button class="cf-submit" onclick="submitContact()">إرسال الرسالة ←</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<!-- Google Map Strip -->
+<div class="map-strip">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3711.5!2d39.1728!3d21.5433!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzM1LjkiTiAzOcKwMTAnMjIuMSJF!5e0!3m2!1sar!2ssa!4v1700000000000!5m2!1sar!2ssa"
+    width="100%" height="300" style="border:0;display:block;filter:grayscale(20%) contrast(1.1)"
+    allowfullscreen="" loading="lazy">
+  </iframe>
+  <div class="map-pin-card">
+    <div class="map-pin-icon">📍</div>
+    <div>
+      <div class="map-pin-name">مصدر الرخام والأحجار</div>
+      <div class="map-pin-addr">جدة · طريق المدينة · مركز مدينة البناء</div>
+      <a href="https://maps.google.com/?q=جدة+طريق+المدينة+مركز+مدينة+البناء" target="_blank" class="map-pin-link">افتح في خرائط Google ↗</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <div class="logo" style="margin-bottom:.8rem">
+        <div class="logo-mark" style="color:var(--gold);border-color:var(--gold)">م</div>
+        <div><span class="logo-name">مصدر الرخام والأحجار</span><div class="logo-tagline" style="color:rgba(255,255,255,.3)">MASDAR AL-RAKHAAM</div></div>
+      </div>
+      <p>وجهتك الأولى للرخام الطبيعي الفاخر، السيراميك، الترجيت، المغاسل المخصصة والأحجار الطبيعية في جدة.</p>
+      <address>📍 جدة · طريق المدينة · مركز مدينة البناء<br>📱 +966 5X XXX XXXX</address>
+      <div class="socials">
+        <a href="https://wa.me/966500000000" target="_blank" class="soc soc-wa" title="واتساب">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+        <a href="https://instagram.com/masdar.marble" target="_blank" class="soc soc-ig" title="إنستغرام">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://twitter.com/masdar_marble" target="_blank" class="soc" title="تويتر / X">𝕏</a>
+        <a href="https://youtube.com/@masdarmarble" target="_blank" class="soc" title="يوتيوب">▶</a>
+      </div>
+    </div>
+    <div class="ft-col"><h6>منتجاتنا</h6><ul class="ft-links"><li><a href="#">رخام طبيعي</a></li><li><a href="#">سيراميك وبورسلان</a></li><li><a href="#">ترجيت كلاسيكي</a></li><li><a href="#">مغاسل رخام</a></li><li><a href="#">حجر طبيعي</a></li></ul></div>
+    <div class="ft-col"><h6>خدماتنا</h6><ul class="ft-links"><li><a href="#">تفصيل حسب الطلب</a></li><li><a href="#">تركيب احترافي</a></li><li><a href="#">استشارة مجانية</a></li><li><a href="#">معاينة AR</a></li><li><a href="#">عينات مجانية</a></li></ul></div>
+    <div class="ft-col"><h6>روابط سريعة</h6><ul class="ft-links"><li><a href="#home">الرئيسية</a></li><li><a href="#products">المتجر</a></li><li><a href="#calculator">حاسبة المشروع</a></li><li><a href="#gallery">أعمالنا</a></li><li><a href="#quote">عروض الأسعار</a></li></ul></div>
+  </div>
+  <div class="ft-bottom">
+    <p>© 2025 <span>مصدر الرخام والأحجار</span> · جدة — جميع الحقوق محفوظة</p>
+    <p>📍 <span>طريق المدينة · مركز مدينة البناء · جدة</span></p>
+  </div>
+</footer>
+
+<!-- FLOATING -->
+<div class="fl-cart"><button class="fl-cart-btn" onclick="toggleCart()">🛒<span class="cart-badge" id="cartBadge">0</span></button></div>
+<div class="fl-wa"><a href="https://wa.me/966500000000" target="_blank" class="wa-btn"><svg width="25" height="25" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></div>
+
+<!-- CART PANEL -->
+<div class="cart-veil" id="cartVeil" onclick="toggleCart()"></div>
+<div class="cart-panel" id="cartPanel">
+  <div class="cp-head"><div class="cp-title">🛒 سلة المشتريات</div><button class="cp-close" onclick="toggleCart()">✕</button></div>
+  <div class="cp-body" id="cpBody"><div class="cp-empty"><div class="cp-empty-icon">🛒</div><p>السلة فارغة</p></div></div>
+  <div class="cp-foot" id="cpFoot" style="display:none">
+    <div class="cp-total"><span>المجموع</span><span id="cpTotal">0 ر.س</span></div>
+    <button class="cp-checkout" onclick="checkout()">إرسال الطلب عبر واتساب ↗</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+// ── DATA ──
+const products=[
+  {id:1,name:'كالاكاتا إيطالي',cat:'رخام',origin:'إيطاليا',color:'أبيض',use:'داخلي',price:850,unit:'م²',sw:'sw-cala',v:'vein-w',badge:'hot'},
+  {id:2,name:'رخام أبيض سويدي',cat:'رخام',origin:'تركيا',color:'أبيض',use:'أرضيات',price:620,unit:'م²',sw:'sw-onyx',v:'vein-w',badge:null},
+  {id:3,name:'نيغريتو أسود',cat:'رخام',origin:'المكسيك',color:'أسود',use:'داخلي',price:950,unit:'م²',sw:'sw-nero',v:'vein-d',badge:'new'},
+  {id:4,name:'إمبيراتور بني',cat:'رخام',origin:'تركيا',color:'بني',use:'حمامات',price:720,unit:'م²',sw:'sw-emp',v:'vein-b',badge:null},
+  {id:5,name:'رخام خشبي وودسيجن',cat:'رخام',origin:'البرازيل',color:'بيج',use:'أرضيات',price:680,unit:'م²',sw:'sw-brec',v:'',badge:null},
+  {id:6,name:'سيراميك بورسلان رمادي',cat:'سيراميك',origin:'إسبانيا',color:'رمادي',use:'داخلي',price:280,unit:'م²',sw:'sw-cgr',v:'',badge:'new'},
+  {id:7,name:'بورسلان أبيض ناعم',cat:'سيراميك',origin:'الصين',color:'أبيض',use:'أرضيات',price:195,unit:'م²',sw:'sw-onyx',v:'',badge:null},
+  {id:8,name:'ترجيت مريم الكلاسيكي',cat:'ترجيت',origin:'الأردن',color:'بيج',use:'جدران',price:890,unit:'م²',sw:'sw-trav',v:'',badge:'hot'},
+  {id:9,name:'ترجيت ذهبي فاخر',cat:'ترجيت',origin:'إيران',color:'بيج',use:'داخلي',price:1100,unit:'م²',sw:'sw-trav',v:'',badge:null},
+  {id:10,name:'مغسلة مزدوجة كالاكاتا',cat:'مغاسل',origin:'مخصص',color:'أبيض',use:'حمامات',price:3500,unit:'قطعة',sw:'sw-cala',v:'vein-w',badge:'new'},
+  {id:11,name:'مغسلة إسلامية إمبيراتور',cat:'مغاسل',origin:'مخصص',color:'بني',use:'حمامات',price:2800,unit:'قطعة',sw:'sw-emp',v:'vein-b',badge:null},
+  {id:12,name:'بازلت أسود طبيعي',cat:'حجر',origin:'المملكة',color:'أسود',use:'خارجي',price:350,unit:'م²',sw:'sw-bsl',v:'',badge:null},
+];
+
+let cart=[], currentFilter='الكل', currentSearch='', filterColor='', filterOrigin='', filterUse='';
+let selectedSamples=[];
+
+// ── RENDER PRODUCTS ──
+function renderProducts(){
+  let list=products.filter(p=>{
+    if(currentFilter!=='الكل'&&p.cat!==currentFilter)return false;
+    if(currentSearch){
+      const q=currentSearch.toLowerCase();
+      const searchable=(p.name+p.cat+p.origin+p.color+p.use).toLowerCase();
+      if(!searchable.includes(q))return false;
+    }
+    if(filterColor&&p.color!==filterColor)return false;
+    if(filterOrigin&&p.origin!==filterOrigin)return false;
+    if(filterUse&&p.use!==filterUse)return false;
+    return true;
+  });
+  document.getElementById('productsGrid').innerHTML=list.map(p=>`
+    <div class="prod-card">
+      ${p.badge==='new'?'<div class="badge-new">جديد</div>':p.badge==='hot'?'<div class="badge-hot">الأكثر طلبًا</div>':''}
+      <div class="badge-sample" title="طلب عينة" style="cursor:pointer" onclick="quickSample('${p.name}')">عينة</div>
+      <div class="prod-img"><div class="prod-img-bg ${p.sw}" style="position:relative"><div class="${p.v}"></div></div></div>
+      <div class="prod-info">
+        <div class="prod-cat">${p.cat}</div>
+        <div class="prod-name">${p.name}</div>
+        <div class="prod-meta">
+          <span>📍 ${p.origin}</span>
+          <span>🎨 ${p.color}</span>
+          <span>🏠 ${p.use}</span>
+        </div>
+        <div class="prod-foot">
+          <div class="prod-price">${p.price.toLocaleString()} ر.س <small>/ ${p.unit}</small></div>
+          <div class="prod-actions">
+            <button class="btn-sample" onclick="quickSample('${p.name}')" title="طلب عينة">🎁</button>
+            <button class="btn-quote-sm" onclick="openProduct(${p.id})">التفاصيل</button>
+            <button class="btn-cart" onclick="addToCart(${p.id})" title="أضف للسلة">+</button>
+          </div>
+        </div>
+      </div>
+    </div>`).join('');
+}
+
+function filterProducts(cat,btn){
+  currentFilter=cat;
+  if(btn){document.querySelectorAll('.pill').forEach(b=>b.classList.remove('active'));btn.classList.add('active');}
+  renderProducts();
+  if(cat!=='الكل')document.getElementById('products').scrollIntoView({behavior:'smooth'});
+}
+
+function searchProducts(q){currentSearch=q.trim();renderProducts();}
+
+function applyFilters(){
+  const sels=document.querySelectorAll('.adv-sel');
+  filterColor=sels[0]?.value||'';filterOrigin=sels[1]?.value||'';filterUse=sels[2]?.value||'';
+  renderProducts();
+}
+
+// WhatsApp calc sender
+function sendCalcToWA(elId,totalStr){
+  const rows=[...document.getElementById(elId).querySelectorAll('.result-row')];
+  const lines=rows.map(r=>`• ${r.querySelector('.result-lbl').textContent}: ${r.querySelector('.result-val').textContent}`).join('\n');
+  const msg=`مرحباً مصدر الرخام 👋\nأجريت حساباً عبر موقعكم:\n\n${lines}\n\nأرجو الحصول على عرض سعر دقيق لهذا المشروع.`;
+  window.open(`https://wa.me/966500000000?text=${encodeURIComponent(msg)}`,'_blank');
+}
+
+// ── CART ──
+function addToCart(id){
+  const p=products.find(x=>x.id===id);const ex=cart.find(x=>x.id===id);
+  ex?ex.qty++:cart.push({...p,qty:1});updateCart();showToastMsg(`تمت إضافة "${p.name}" للسلة ✓`);
+}
+function removeFromCart(id){cart=cart.filter(x=>x.id!==id);updateCart();}
+function updateCart(){
+  const count=cart.reduce((s,x)=>s+x.qty,0);
+  document.getElementById('cartBadge').textContent=count;
+  const total=cart.reduce((s,x)=>s+x.price*x.qty,0);
+  const el=document.getElementById('cpTotal');if(el)el.textContent=total.toLocaleString()+' ر.س';
+  const body=document.getElementById('cpBody');const foot=document.getElementById('cpFoot');
+  if(!body)return;
+  if(!cart.length){body.innerHTML='<div class="cp-empty"><div class="cp-empty-icon">🛒</div><p>السلة فارغة</p></div>';foot&&(foot.style.display='none');}
+  else{foot&&(foot.style.display='block');body.innerHTML=cart.map(c=>`<div class="cp-item"><div class="cp-thumb"><div class="${c.sw}" style="width:100%;height:100%;position:relative"><div class="${c.v}"></div></div></div><div class="cp-info"><div class="cp-iname">${c.name}</div><div class="cp-icat">${c.cat} × ${c.qty}</div><div class="cp-iprice">${(c.price*c.qty).toLocaleString()} ر.س</div></div><button class="cp-del" onclick="removeFromCart(${c.id})">🗑</button></div>`).join('');}
+}
+function toggleCart(){document.getElementById('cartPanel').classList.toggle('open');document.getElementById('cartVeil').classList.toggle('open');}
+function checkout(){
+  if(!cart.length)return;
+  const lines=cart.map(c=>`• ${c.name} × ${c.qty} = ${(c.price*c.qty).toLocaleString()} ر.س`).join('\n');
+  const total=cart.reduce((s,c)=>s+c.price*c.qty,0);
+  const msg=`مرحباً مصدر الرخام والأحجار 👋\n\nأريد الطلب التالي:\n${lines}\n\nالمجموع: ${total.toLocaleString()} ر.س`;
+  window.open(`https://wa.me/966500000000?text=${encodeURIComponent(msg)}`,'_blank');
+}
+
+// ── QUICK ACTIONS ──
+function quickSample(name){document.getElementById('samples').scrollIntoView({behavior:'smooth'});showToastMsg(`🎁 انتقل لقسم العينات لطلب عينة "${name}"`);}
+function quickQuote(name){document.getElementById('quote').scrollIntoView({behavior:'smooth'});showToastMsg(`📋 انتقل لطلب عرض سعر لـ "${name}"`);}
+
+// ── SAMPLES ──
+function selectSample(el,name){
+  if(el.classList.contains('selected')){el.classList.remove('selected');selectedSamples=selectedSamples.filter(s=>s!==name);}
+  else{if(selectedSamples.length>=3){showToastMsg('⚠️ يمكنك اختيار 3 عينات كحد أقصى');return;}el.classList.add('selected');selectedSamples.push(name);}
+  document.getElementById('selectedSamples').textContent=selectedSamples.length?selectedSamples.join(' · '):'لم يتم اختيار عينات بعد...';
+}
+function submitSamples(){
+  if(!selectedSamples.length){showToastMsg('⚠️ اختر عينة واحدة على الأقل');return;}
+  showToastMsg('✅ تم استلام طلب العينات! سيتم التواصل معك خلال 24 ساعة');
+}
+
+// ── CALCULATOR ──
+function switchTab(tab){
+  document.querySelectorAll('.ctab,.ctab-content').forEach(el=>el.classList.remove('active'));
+  event.target.classList.add('active');
+  document.getElementById('tab-'+tab).classList.add('active');
+}
+function showResult(elId,rows){
+  const el=document.getElementById(elId);el.className='calc-result show';
+  const total=rows[rows.length-1][1];
+  el.innerHTML=rows.map((r,i)=>`<div class="result-row${i===rows.length-1?' result-total':''}"><span class="result-lbl">${r[0]}</span><span class="result-val">${r[1]}</span></div>`).join('')
+  +`<div class="result-note">* السعر تقديري. تواصل معنا للحصول على عرض سعر دقيق</div>
+  <button class="calc-wa-btn" onclick="sendCalcToWA('${elId}','${total}')">📲 أرسل هذا الحساب لواتساب واحصل على عرض دقيق</button>`;
+}
+function calcFloor(){
+  const l=+document.getElementById('floor-l').value,w=+document.getElementById('floor-w').value;
+  if(!l||!w){showToastMsg('⚠️ أدخل الطول والعرض');return;}
+  const area=l*w,withWaste=area*1.12,mat=+document.getElementById('floor-mat').value,install=+document.getElementById('floor-install').value;
+  const matCost=withWaste*mat,installCost=area*install,total=matCost+installCost;
+  showResult('floor-result',[['المساحة الصافية',`${area.toFixed(2)} م²`],['مع هامش الهدر (12%)',`${withWaste.toFixed(2)} م²`],['تكلفة المادة',`${matCost.toFixed(0).toLocaleString()} ر.س`],install?['تكلفة التركيب',`${installCost.toFixed(0).toLocaleString()} ر.س`]:null,['التكلفة الإجمالية',`${total.toFixed(0).toLocaleString()} ر.س`]].filter(Boolean));
+}
+function calcWall(){
+  const w=+document.getElementById('wall-w').value,h=+document.getElementById('wall-h').value,num=+document.getElementById('wall-num').value||1;
+  if(!w||!h){showToastMsg('⚠️ أدخل العرض والارتفاع');return;}
+  const area=w*h*num,withWaste=area*1.1,mat=+document.getElementById('wall-mat').value;
+  const total=withWaste*mat;
+  showResult('wall-result',[['مساحة الجدران',`${area.toFixed(2)} م²`],['مع هامش الهدر (10%)',`${withWaste.toFixed(2)} م²`],['نوع المادة',document.getElementById('wall-mat').options[document.getElementById('wall-mat').selectedIndex].text.split('—')[0]],['التكلفة التقديرية',`${total.toFixed(0).toLocaleString()} ر.س`]]);
+}
+function calcCounter(){
+  const l=+document.getElementById('ctr-l').value,d=+document.getElementById('ctr-d').value||60;
+  if(!l){showToastMsg('⚠️ أدخل الطول');return;}
+  const mat=+document.getElementById('ctr-mat').value,sink=+document.getElementById('ctr-sink').value;
+  const ctrCost=l*mat,total=ctrCost+sink;
+  showResult('ctr-result',[['طول الكاونتر',`${l} متر طولي`],['تكلفة الرخام',`${ctrCost.toLocaleString()} ر.س`],sink?['تكلفة المغسلة',`${sink.toLocaleString()} ر.س`]:null,['الإجمالي',`${total.toLocaleString()} ر.س`]].filter(Boolean));
+}
+
+// ── AR ──
+function switchAR(el,bg){
+  document.querySelectorAll('.ar-swatch-btn').forEach(b=>b.classList.remove('sel'));
+  el.classList.add('sel');
+  const s=document.getElementById('arScreen');
+  s.style.background=bg;s.style.transition='background .6s';
+  const vein=`<div class="ar-overlay-ui"><div class="ar-top-bar"><div class="ar-badge">AR LIVE</div><div style="display:flex;gap:4px"><div class="ar-corner tl"></div><div class="ar-corner tr"></div></div></div><div class="ar-corners" style="margin-top:auto"><div class="ar-corner bl"></div><div class="ar-corner br"></div></div><div class="ar-bottom"><div class="ar-swatch-btn" onclick="switchAR(this,'linear-gradient(135deg,#F0EDE8,#D8D0C0)')"></div><div class="ar-swatch-btn" onclick="switchAR(this,'linear-gradient(135deg,#1A1818,#252222)')"></div><div class="ar-swatch-btn sel" onclick="switchAR(this,'${bg}')"></div><div class="ar-swatch-btn" onclick="switchAR(this,'linear-gradient(135deg,#4A3020,#5A3C28)')"></div></div></div>`;
+  showToastMsg('🎨 تم تغيير نوع الرخام في المعاينة');
+}
+
+// ── FORMS ──
+function submitQuote(){showToastMsg('✅ تم استلام طلبك! سيتواصل معك فريقنا خلال ساعات');}
+function submitContact(){showToastMsg('✅ تم إرسال رسالتك! سنرد عليك قريباً');}
+
+// ── TOAST ──
+let toastT;
+function showToastMsg(msg){
+  const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');
+  clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),3500);
+}
+
+// ── NAV + TOP BAR SCROLL ──
+let lastScroll=0;
+window.addEventListener('scroll',()=>{
+  const cur=scrollY;
+  const tb=document.getElementById('topBar');
+  const nav=document.getElementById('navbar');
+  const tbH=tb?tb.offsetHeight:38;
+
+  // Hide topbar on scroll down, show on scroll up
+  if(cur>lastScroll&&cur>80){
+    tb&&tb.classList.add('hidden');
+    nav.style.top='0';
+  } else {
+    tb&&tb.classList.remove('hidden');
+    nav.style.top=tbH+'px';
+  }
+  lastScroll=cur;
+
+  // Scrolled class for nav bg
+  nav.classList.toggle('scrolled',cur>60);
+});
+
+// ── REVEAL ──
+const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+// ── HERO SLIDER ──
+let slideIdx=0;
+const slides=document.querySelectorAll('.hslide');
+const dots=document.querySelectorAll('.hdot');
+function goSlide(n){
+  slides[slideIdx].classList.remove('active');dots[slideIdx].classList.remove('active');
+  slideIdx=n;
+  slides[slideIdx].classList.add('active');dots[slideIdx].classList.add('active');
+}
+function shiftSlide(dir){goSlide((slideIdx+dir+slides.length)%slides.length);}
+setInterval(()=>shiftSlide(1),5000);
+
+// ── GALLERY FILTER ──
+function filterGallery(cat,btn){
+  document.querySelectorAll('.gpill').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.gal-item[data-cat]').forEach(item=>{
+    item.classList.toggle('hidden', cat!=='الكل' && item.dataset.cat!==cat);
+  });
+}
+
+// ── PROJECT DATA ──
+const projects=[
+  {title:'مغسلة مزدوجة كالاكاتا',cat:'حمامات',loc:'جدة · فيلا خاصة · 2024',img:'/mnt/user-data/uploads/473117164_1799770887541379_8907598547697613397_n.jpg',specs:[{l:'نوع الرخام',v:'كالاكاتا إيطالي'},{l:'المساحة',v:'4.5 م²'},{l:'المدة',v:'7 أيام'},{l:'التشطيب',v:'مصقول فاخر'}],desc:'مغسلة مزدوجة مصنوعة من رخام كالاكاتا الإيطالي الأصيل. تصميم floating مع إضاءة LED ذهبية ومرايا دائرية. تركيب احترافي كامل.'},
+  {title:'نافورة داخلية متدرجة',cat:'ديكور',loc:'مجمع تجاري · طريق المدينة · جدة',img:'/mnt/user-data/uploads/473045195_1799770847541383_1356885376550830972_n.jpg',specs:[{l:'نوع الحجر',v:'بازلت طبيعي'},{l:'الارتفاع',v:'2.2 متر'},{l:'المدة',v:'14 يوم'},{l:'النوع',v:'نافورة متدرجة'}],desc:'نافورة داخلية بحجر البازلت الطبيعي. تصميم درجات متدرجة مع إضاءة تحت الماء وزراعة خضراء جانبية. أيقونة معمارية داخلية.'},
+  {title:'حمام وود ستايل فاخر',cat:'حمامات',loc:'فيلا خاصة · جدة 2024',img:'/mnt/user-data/uploads/473279740_1799770694208065_6042054703517432098_n.jpg',specs:[{l:'نوع الرخام',v:'رخام خشبي وودسيجن'},{l:'المساحة',v:'8 م²'},{l:'المدة',v:'10 أيام'},{l:'الأسلوب',v:'مودرن كونتمبوراري'}],desc:'حمام فاخر بالأسلوب المودرن. مزيج بين الرخام الخشبي والخشب الطبيعي مع مغاسل vessel. ثلاث مرايا بإطار أسود وإضاءة دافئة.'},
+  {title:'مغسلة إسلامية إمبيراتور',cat:'مغاسل',loc:'جدة · تصميم مخصص',img:'/mnt/user-data/uploads/473600614_1799770884208046_1202027553519313849_n.jpg',specs:[{l:'نوع الرخام',v:'إمبيراتور بني'},{l:'عدد الأحواض',v:'2 حوض'},{l:'المدة',v:'5 أيام'},{l:'التصميم',v:'إسلامي كلاسيكي'}],desc:'مغسلة مزدوجة بنمط إسلامي كلاسيكي. رخام إمبيراتور البني الفاخر مع واجهة بنقوش جبس ومرآة بإطار إسلامي هندسي.'},
+  {title:'مغسلة وودسيجن مودرن',cat:'مغاسل',loc:'جدة · فيلا خاصة 2024',img:'/mnt/user-data/uploads/473038500_1799770910874710_7475267860950743856_n.jpg',specs:[{l:'نوع الرخام',v:'رخام وودسيجن'},{l:'عدد الأحواض',v:'حوض واحد'},{l:'الإضاءة',v:'مرآة LED ذهبية'},{l:'الأسلوب',v:'مودرن مينيمال'}],desc:'مغسلة مفردة بتصميم floating أنيق. رخام وودسيجن بخطوطه الطبيعية مع حنفية برونزية وإطلالة مرآة LED ذهبية.'},
+  {title:'مغسلة أونيكس مزدوجة',cat:'مغاسل',loc:'جدة · مشروع فندقي',img:'/mnt/user-data/uploads/473246017_1799770650874736_3975964317159661571_n.jpg',specs:[{l:'نوع الرخام',v:'أونيكس فاتح + إمبيراتور'},{l:'عدد الأحواض',v:'2 حوض'},{l:'المدة',v:'6 أيام'},{l:'النوع',v:'تجاري فندقي'}],desc:'مغسلة مزدوجة لمشروع فندقي. رخام أونيكس فاتح للسطح مع إطار إمبيراتور داكن وخزانة تحتية بتصميم classic مع شبكة ديكورية.'},
+];
+
+function openProject(i){
+  const p=projects[i];
+  document.getElementById('projModalInner').innerHTML=`
+    <div class="proj-img-side">
+      <img src="${p.img}" alt="${p.title}" style="width:100%;height:100%;object-fit:cover">
+    </div>
+    <div class="proj-info-side">
+      <div class="proj-cat-badge">${p.cat}</div>
+      <div class="proj-title">${p.title}</div>
+      <div class="proj-location">📍 ${p.loc}</div>
+      <div class="proj-specs">${p.specs.map(s=>`<div class="proj-spec"><div class="proj-spec-lbl">${s.l}</div><div class="proj-spec-val">${s.v}</div></div>`).join('')}</div>
+      <div class="proj-desc">${p.desc}</div>
+      <div class="proj-cta-row">
+        <button class="btn-gold" onclick="showToastMsg('📲 جارٍ فتح واتساب...');closeProject()">اطلب مشروعاً مماثلاً</button>
+        <button class="nav-btn-ghost" onclick="closeProject()">إغلاق</button>
+      </div>
+    </div>`;
+  document.getElementById('projVeil').classList.add('open');
+  document.getElementById('projModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeProject(){
+  document.getElementById('projVeil').classList.remove('open');
+  document.getElementById('projModal').classList.remove('open');
+  document.body.style.overflow='';
+}
+
+// ── PRODUCT DETAIL MODAL ──
+function openProduct(id){
+  const p=products.find(x=>x.id===id);if(!p)return;
+  const swatchStyle=getSwatchStyle(p.sw,p.v);
+  const uses=p.use.split(',').map(u=>`<span class="pm-use-tag">${u.trim()}</span>`).join('');
+  const html=`
+    <div class="pm-inner">
+      <div class="pm-img">
+        <div class="pm-img-bg ${p.sw}" style="position:relative;min-height:400px">
+          <div class="${p.v}" style="position:absolute;inset:0"></div>
+        </div>
+        <div class="pm-zoom-hint">🔍 مرّر للتكبير</div>
+      </div>
+      <div class="pm-info">
+        <div class="pm-cat">${p.cat}</div>
+        <div class="pm-name">${p.name}</div>
+        <div class="pm-origin">📍 المنشأ: ${p.origin} &nbsp;·&nbsp; 🎨 اللون: ${p.color}</div>
+        <div class="pm-price-row">
+          <span class="pm-price">${p.price.toLocaleString()}</span>
+          <span class="pm-price-unit">ر.س / ${p.unit}</span>
+        </div>
+        <div class="pm-specs-grid">
+          <div class="pm-spec"><div class="pm-spec-lbl">التصنيف</div><div class="pm-spec-val">${p.cat}</div></div>
+          <div class="pm-spec"><div class="pm-spec-lbl">المنشأ</div><div class="pm-spec-val">${p.origin}</div></div>
+          <div class="pm-spec"><div class="pm-spec-lbl">اللون</div><div class="pm-spec-val">${p.color}</div></div>
+          <div class="pm-spec"><div class="pm-spec-lbl">الاستخدام</div><div class="pm-spec-val">${p.use}</div></div>
+        </div>
+        <div class="pm-desc">رخام طبيعي أصيل بجودة استثنائية. مناسب لمختلف التطبيقات الداخلية والخارجية. متوفر بمقاسات قياسية أو حسب الطلب.</div>
+        <div class="pm-uses">
+          <div class="pm-uses-title">مناسب لـ:</div>
+          <div class="pm-use-tags"><span class="pm-use-tag">${p.use}</span><span class="pm-use-tag">أرضيات</span><span class="pm-use-tag">جدران</span></div>
+        </div>
+        <div class="pm-actions">
+          <button class="pm-btn-cart" onclick="addToCart(${p.id});closeProdModal()">+ أضف للسلة</button>
+          <div class="pm-btn-row">
+            <button class="pm-btn-sm" onclick="quickSample('${p.name}');closeProdModal()">🎁 طلب عينة</button>
+            <button class="pm-btn-sm" onclick="quickQuote('${p.name}');closeProdModal()">📋 عرض سعر</button>
+          </div>
+        </div>
+      </div>
+    </div>`;
+  document.getElementById('prodModalInner').innerHTML=html;
+  document.getElementById('prodModalVeil').classList.add('open');
+  document.getElementById('prodModalEl').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeProdModal(){
+  document.getElementById('prodModalVeil').classList.remove('open');
+  document.getElementById('prodModalEl').classList.remove('open');
+  document.body.style.overflow='';
+}
+function getSwatchStyle(sw,v){return '';}
+
+// ── CURSOR ──
+const cur=document.getElementById('cursor'),curR=document.getElementById('cursorRing');
+document.addEventListener('mousemove',e=>{cur.style.left=e.clientX-4+'px';cur.style.top=e.clientY-4+'px';curR.style.left=e.clientX-18+'px';curR.style.top=e.clientY-18+'px'});
+
+// ── INIT ──
+renderProducts();
+</script>
+</body>
+</html>
